@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0a0c12" />
+  <title>playeruption · Indie Games</title>
+  <meta name="description" content="playeruption is an independent game micro-studio crafting compact, offline-first tactical games. Play Wheels of Urizen on Android and in your browser." />
+  <link rel="canonical" href="https://playeruption.games/" />
+  <link rel="icon" type="image/png" href="/assets/playeruption-logo-400x400.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="playeruption · Indie Games" />
+  <meta property="og:description" content="Compact, offline-first tactical indie games. Out now: Wheels of Urizen on Google Play and itch.io." />
+  <meta property="og:url" content="https://playeruption.games/" />
+  <meta property="og:image" content="https://playeruption.games/assets/feature-graphic-1024x500.png" />
+  <style>
+    :root {
+      --bg: #0a0c12;
+      --panel: #10141f;
+      --panel-inner: #0b0e15;
+      --border: #2a3246;
+      --cyan: #00c8ff;
+      --crimson: #ff283c;
+      --gold: #ffcb3d;
+      --mint: #47e88a;
+      --text: #e8ecf4;
+      --muted: #98a3ba;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: radial-gradient(circle at 50% 0%, #151b2b 0%, var(--bg) 58%);
+      color: var(--text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      line-height: 1.6;
+    }
+    .split-rule {
+      height: 4px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+    .split-rule span:first-child { background: var(--cyan); }
+    .split-rule span:last-child { background: var(--crimson); }
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 28px 16px 56px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .brand-row img {
+      width: 56px;
+      height: 56px;
+      border: 1px solid var(--border);
+      display: block;
+    }
+    .brand-name {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      color: #ffffff;
+    }
+    .brand-sub {
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .lang-switch {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      background: var(--panel-inner);
+    }
+    .lang-switch button {
+      background: transparent;
+      color: var(--muted);
+      border: 0;
+      padding: 7px 12px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .lang-switch button.active {
+      background: #1d273b;
+      color: var(--gold);
+    }
+    .nav-link {
+      color: var(--cyan);
+      text-decoration: none;
+      font-size: 13px;
+      padding: 6px 10px;
+      border: 1px solid var(--border);
+      background: var(--panel-inner);
+    }
+    .nav-link:hover { border-color: var(--cyan); }
+    .card {
+      margin-top: 26px;
+      background: var(--panel);
+      border: 2px solid var(--border);
+      padding: 22px;
+    }
+    .eyebrow {
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--cyan);
+      margin-bottom: 8px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(24px, 4vw, 32px);
+      color: var(--gold);
+      line-height: 1.2;
+    }
+    .hero-img {
+      width: 100%;
+      height: auto;
+      border: 1px solid var(--border);
+      display: block;
+      margin: 16px 0;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 14px 0 18px;
+    }
+    .badge {
+      font-size: 12px;
+      padding: 3px 9px;
+      border: 1px solid var(--border);
+      background: var(--panel-inner);
+      color: var(--text);
+    }
+    .badge.ok {
+      border-color: var(--mint);
+      color: var(--mint);
+    }
+    p {
+      margin: 0 0 14px;
+      color: #d6deed;
+      font-size: 14px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 11px 16px;
+      border: 2px solid var(--border);
+      background: var(--panel-inner);
+      color: var(--text);
+    }
+    .btn.primary {
+      border-color: var(--gold);
+      color: #090b10;
+      background: var(--gold);
+    }
+    .btn.cyan {
+      border-color: var(--cyan);
+      color: var(--cyan);
+    }
+    .btn:hover { opacity: 0.9; }
+    footer {
+      margin-top: 28px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    footer a { color: var(--gold); }
+    [data-lang-block="it"] { display: none; }
+    html[data-ui-lang="it"] [data-lang-block="en"] { display: none; }
+    html[data-ui-lang="it"] [data-lang-block="it"] { display: block; }
+    html[data-ui-lang="it"] span[data-lang-block="it"],
+    html[data-ui-lang="en"] span[data-lang-block="en"] { display: inline; }
+  </style>
+</head>
+<body>
+  <div class="split-rule" aria-hidden="true"><span></span><span></span></div>
+  <div class="wrap">
+    <header>
+      <div class="brand-row">
+        <img src="/assets/playeruption-logo-400x400.png" alt="playeruption logo" width="56" height="56" />
+        <div>
+          <div class="brand-name">playeruption</div>
+          <div class="brand-sub">
+            <span data-lang-block="en">indie games · now forging</span>
+            <span data-lang-block="it">giochi indie · sviluppo indipendente</span>
+          </div>
+        </div>
+      </div>
+      <div class="nav-right">
+        <a class="nav-link" href="/press/">Press Kit</a>
+        <a class="nav-link" href="/privacy/">Privacy</a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-set-lang="en" class="active">EN</button>
+          <button type="button" data-set-lang="it">IT</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="card">
+        <div class="eyebrow">
+          <span data-lang-block="en">Featured Release · v1.0.1</span>
+          <span data-lang-block="it">Titolo Disponibile · v1.0.1</span>
+        </div>
+        <h1>Wheels of Urizen</h1>
+        <img class="hero-img" src="/assets/feature-graphic-1024x500.png" alt="Wheels of Urizen key art" width="1024" height="500" />
+
+        <div class="badges">
+          <span class="badge ok">€0.99 · Premium</span>
+          <span class="badge ok">Zero Ads · Zero IAP</span>
+          <span class="badge">100% Offline</span>
+          <span class="badge">Portrait 9:16</span>
+          <span class="badge">12 Languages</span>
+        </div>
+
+        <div data-lang-block="en">
+          <p>
+            A tactical 1-bit clockwork roguelike RPG where you spin, LOCK, and SHIFT three brass cylinders by one notch using Free Will pips. Carve new faces onto your cylinders at the Anvil, build across 6 classes and 84 relics, and ascend five strata to confront Urizen.
+          </p>
+        </div>
+
+        <div data-lang-block="it">
+          <p>
+            Un RPG roguelike tattico in pixel-art 1-bit dove giri, blocchi (LOCK) e sposti di una tacca (SHIFT) tre cilindri d'ottone usando i punti Volonta. Incidi nuovi simboli all'Incudine, combina 6 classi e 84 reliquie e scala cinque strati meccanici fino allo scontro con Urizen.
+          </p>
+        </div>
+
+        <div class="cta-row">
+          <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.playeruption.wheelsofurizen" target="_blank" rel="noopener">
+            <span data-lang-block="en">Google Play (€0.99)</span>
+            <span data-lang-block="it">Google Play (€0.99)</span>
+          </a>
+          <a class="btn cyan" href="https://playeruption.itch.io/wheels-of-urizen" target="_blank" rel="noopener">
+            <span data-lang-block="en">Play Free Browser Demo (itch.io)</span>
+            <span data-lang-block="it">Gioca Demo Gratuita Browser (itch.io)</span>
+          </a>
+          <a class="btn" href="/press/">
+            <span data-lang-block="en">Open Press Kit &amp; Assets</span>
+            <span data-lang-block="it">Apri Press Kit e Asset</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div>playeruption · <a href="mailto:press@playeruption.games">press@playeruption.games</a></div>
+      <div><a href="/press/">Press Kit</a> · <a href="/privacy/">Privacy Policy</a></div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var html = document.documentElement;
+      var btns = document.querySelectorAll('[data-set-lang]');
+      function applyLang(lang) {
+        var next = lang === 'it' ? 'it' : 'en';
+        html.setAttribute('data-ui-lang', next);
+        html.setAttribute('lang', next);
+        btns.forEach(function (b) {
+          b.classList.toggle('active', b.getAttribute('data-set-lang') === next);
+        });
+      }
+      var paramLang = new URLSearchParams(window.location.search).get('lang');
+      applyLang(paramLang === 'it' ? 'it' : 'en');
+      btns.forEach(function (b) {
+        b.addEventListener('click', function () {
+          applyLang(b.getAttribute('data-set-lang'));
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

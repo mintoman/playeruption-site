@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en" data-ui-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#040507" />
+  <title>Wheels of Urizen · Press Kit | playeruption</title>
+  <meta name="description" content="Official press kit for Wheels of Urizen: €0.99 offline 3-cylinder clockwork roguelike RPG on Google Play with free HTML5 browser demo on itch.io." />
+  <link rel="canonical" href="https://playeruption.games/press/" />
+  <link rel="icon" type="image/png" href="/assets/play-icon-512x512.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Wheels of Urizen · Press Kit" />
+  <meta property="og:description" content="Tactical 3-cylinder clockwork roguelike RPG. €0.99 on Google Play, zero ads, zero IAP, 100% offline, 12 languages, free HTML5 demo on itch.io." />
+  <meta property="og:url" content="https://playeruption.games/press/" />
+  <meta property="og:image" content="https://playeruption.games/assets/feature-graphic-1024x500.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <style>
+    :root {
+      --bg: #040507;
+      --panel: #0b0e15;
+      --panel-alt: #101521;
+      --border: #2d354a;
+      --gold: #ffcb3d;
+      --cyan: #5ce1e6;
+      --mint: #47e88a;
+      --text: #e8ecf4;
+      --muted: #8b95ad;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 20px 16px 64px;
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid #1f2636;
+      margin-bottom: 22px;
+    }
+    .crumb {
+      font-size: 12.5px;
+      color: var(--cyan);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .crumb a {
+      color: var(--cyan);
+      text-decoration: none;
+    }
+    .crumb a:hover { text-decoration: underline; }
+    .top-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .lang-switch {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      background: var(--panel);
+    }
+    .lang-switch button {
+      background: transparent;
+      color: var(--muted);
+      border: 0;
+      padding: 6px 12px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .lang-switch button.active {
+      background: #1a2438;
+      color: var(--gold);
+    }
+    .panel {
+      background: var(--panel);
+      border: 2px solid var(--border);
+      padding: 22px;
+      margin-bottom: 20px;
+    }
+    .hero-head {
+      display: grid;
+      grid-template-columns: 84px 1fr;
+      gap: 16px;
+      align-items: center;
+    }
+    .hero-icon {
+      width: 84px;
+      height: 84px;
+      border: 2px solid var(--border);
+      image-rendering: pixelated;
+    }
+    .badge {
+      display: inline-block;
+      border: 1px solid var(--mint);
+      color: var(--mint);
+      padding: 2px 8px;
+      font-size: 11.5px;
+      margin-bottom: 8px;
+    }
+    h1 {
+      margin: 0 0 4px;
+      color: var(--gold);
+      font-size: clamp(22px, 4vw, 30px);
+      letter-spacing: 0.03em;
+    }
+    .subline {
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .pitch {
+      margin: 16px 0;
+      padding: 14px 16px;
+      background: var(--panel-alt);
+      border-left: 3px solid var(--gold);
+      font-size: 14px;
+      color: #f0f4fc;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 10px 15px;
+      border: 2px solid var(--border);
+      background: var(--panel-alt);
+      color: var(--text);
+      cursor: pointer;
+    }
+    .btn.primary {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: #050608;
+    }
+    .btn.cyan {
+      border-color: var(--cyan);
+      color: var(--cyan);
+    }
+    .btn:hover { opacity: 0.9; }
+    h2 {
+      margin: 0 0 14px;
+      color: var(--cyan);
+      font-size: 15px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .fact-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+    .fact-table th,
+    .fact-table td {
+      padding: 8px 6px;
+      border-bottom: 1px solid #1e2434;
+      text-align: left;
+      vertical-align: top;
+    }
+    .fact-table th {
+      width: 34%;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .fact-table td { color: var(--text); }
+    .fact-table a { color: var(--gold); }
+    ul.clean {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 13.5px;
+      color: #dce2ee;
+    }
+    ul.clean li { margin-bottom: 10px; }
+    ul.clean strong { color: var(--gold); }
+    .video-box {
+      width: 100%;
+      background: #000000;
+      border: 1px solid var(--border);
+      display: block;
+    }
+    .art-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 14px;
+    }
+    .art-card {
+      background: var(--panel-alt);
+      border: 1px solid var(--border);
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      justify-content: space-between;
+    }
+    .art-card img {
+      width: 100%;
+      height: 120px;
+      object-fit: contain;
+      background: #05070b;
+      border: 1px solid #1f2636;
+    }
+    .art-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .mini-dl {
+      color: var(--gold);
+      text-decoration: none;
+      border: 1px solid var(--gold);
+      padding: 2px 7px;
+      font-size: 11px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .mini-dl:hover {
+      background: var(--gold);
+      color: #050608;
+    }
+    .gallery-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .gallery-head h2 { margin: 0; }
+    .shot-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
+      gap: 14px;
+    }
+    .shot-card {
+      margin: 0;
+      background: var(--panel-alt);
+      border: 1px solid var(--border);
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .shot-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border: 1px solid #1f2636;
+    }
+    .shot-card figcaption {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 11.5px;
+      color: #cdd5e6;
+      line-height: 1.4;
+    }
+    footer {
+      margin-top: 24px;
+      font-size: 12.5px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    footer a { color: var(--gold); }
+    .copy-note {
+      font-size: 12px;
+      color: var(--mint);
+      margin-left: 8px;
+    }
+    [data-lang-block="it"] { display: none; }
+    html[data-ui-lang="it"] [data-lang-block="en"] { display: none; }
+    html[data-ui-lang="it"] [data-lang-block="it"] { display: block; }
+    html[data-ui-lang="it"] span[data-lang-block="it"],
+    html[data-ui-lang="en"] span[data-lang-block="en"] { display: inline; }
+    [data-shot-set="it"] { display: none; }
+    html[data-shot-lang="it"] [data-shot-set="en"] { display: none; }
+    html[data-shot-lang="it"] [data-shot-set="it"] { display: grid; }
+    @media (max-width: 560px) {
+      .hero-head { grid-template-columns: 64px 1fr; }
+      .hero-icon { width: 64px; height: 64px; }
+      .panel { padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="topbar">
+      <div class="crumb">
+        <a href="/">playeruption</a> · Press Kit
+      </div>
+      <div class="top-actions">
+        <a class="mini-dl" href="/privacy/">Privacy</a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-set-lang="en" class="active">EN</button>
+          <button type="button" data-set-lang="it">IT</button>
+        </div>
+      </div>
+    </nav>
+
+    <section class="panel">
+      <div class="hero-head">
+        <img class="hero-icon" src="/assets/play-icon-512x512.png" alt="Wheels of Urizen app icon" width="84" height="84" />
+        <div>
+          <span class="badge">PREMIUM €0.99 · ZERO ADS · ZERO IAP · 100% OFFLINE</span>
+          <h1>Wheels of Urizen</h1>
+          <div class="subline">
+            <span data-lang-block="en">Tactical 3-Cylinder Clockwork Roguelike RPG · v1.0.1 · Android &amp; HTML5 Demo</span>
+            <span data-lang-block="it">RPG Roguelike Tattico a 3 Cilindri · v1.0.1 · Android e Demo HTML5</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="pitch">
+        <span data-lang-block="en">
+          Spin, LOCK, and SHIFT three brass cylinders by one notch with Free Will pips to turn a bad roll into a lethal combo across five clockwork strata. Forge new faces onto your reels at the Anvil, collect 84 relics across 6 classes, and take a break at The Ink Pier to fish 24 abyssal specimens.
+        </span>
+        <span data-lang-block="it">
+          Gira, blocca (LOCK) e sposta di una tacca (SHIFT) tre cilindri d'ottone usando i punti Volonta per trasformare un tiro perso in una Tripla Congiunzione attraverso cinque strati meccanici. Incidi nuove facce all'Incudine, equipaggia 84 reliquie su 6 classi e rilassati al Molo d'Inchiostro pescando 24 specie abissali.
+        </span>
+      </div>
+
+      <div class="cta-row">
+        <a class="btn primary" href="/press/wheels-of-urizen-presskit.zip" download>
+          <span data-lang-block="en">Download Press Kit (.zip · 1.55 MB)</span>
+          <span data-lang-block="it">Scarica Press Kit (.zip · 1.55 MB)</span>
+        </a>
+        <a class="btn cyan" href="https://play.google.com/store/apps/details?id=com.playeruption.wheelsofurizen" target="_blank" rel="noopener">
+          Google Play (€0.99)
+        </a>
+        <a class="btn" href="https://playeruption.itch.io/wheels-of-urizen" target="_blank" rel="noopener">
+          <span data-lang-block="en">Play Browser Demo (itch.io)</span>
+          <span data-lang-block="it">Gioca Demo Browser (itch.io)</span>
+        </a>
+        <button type="button" class="btn" id="copy-pitch-btn">
+          <span data-lang-block="en">Copy Fact Summary</span>
+          <span data-lang-block="it">Copia Scheda Rapida</span>
+        </button>
+        <span class="copy-note" id="copy-status" aria-live="polite"></span>
+      </div>
+    </section>
+
+    <div class="grid-2">
+      <section class="panel">
+        <h2>
+          <span data-lang-block="en">Fact Sheet</span>
+          <span data-lang-block="it">Scheda Tecnica</span>
+        </h2>
+
+        <div data-lang-block="en">
+          <table class="fact-table">
+            <tr><th>Developer</th><td>playeruption (Italy)</td></tr>
+            <tr><th>Release</th><td>Out Now (2026-12 · v1.0.1)</td></tr>
+            <tr><th>Platforms</th><td>Android (<a href="https://play.google.com/store/apps/details?id=com.playeruption.wheelsofurizen" target="_blank" rel="noopener">Google Play</a>) · Free HTML5 Browser Demo (<a href="https://playeruption.itch.io/wheels-of-urizen" target="_blank" rel="noopener">itch.io</a>)</td></tr>
+            <tr><th>Price</th><td>€0.99 / $0.99 one-time purchase. No ads, no IAP, no timers.</td></tr>
+            <tr><th>Connectivity</th><td>100% Offline, local saves, zero data collection.</td></tr>
+            <tr><th>Format</th><td>Portrait 9:16 mobile UI, 1-bit pixel art + 12 shaders, 8-bit Web Audio.</td></tr>
+            <tr><th>Languages</th><td>12 built-in: EN, IT, FR, DE, ES, PT-BR, RU, PL, ZH-CN, ZH-TW, JA, KO.</td></tr>
+            <tr><th>App ID</th><td><code>com.playeruption.wheelsofurizen</code></td></tr>
+            <tr><th>Review Keys</th><td><a href="mailto:press@playeruption.games">press@playeruption.games</a></td></tr>
+          </table>
+        </div>
+
+        <div data-lang-block="it">
+          <table class="fact-table">
+            <tr><th>Sviluppatore</th><td>playeruption (Italia)</td></tr>
+            <tr><th>Uscita</th><td>Disponibile ora (2026-12 · v1.0.1)</td></tr>
+            <tr><th>Piattaforme</th><td>Android (<a href="https://play.google.com/store/apps/details?id=com.playeruption.wheelsofurizen" target="_blank" rel="noopener">Google Play</a>) · Demo HTML5 gratuita (<a href="https://playeruption.itch.io/wheels-of-urizen" target="_blank" rel="noopener">itch.io</a>)</td></tr>
+            <tr><th>Prezzo</th><td>€0.99 / $0.99 acquisto singolo. Zero pubblicita, zero IAP, zero timer.</td></tr>
+            <tr><th>Connessione</th><td>100% Offline, salvataggi locali, nessuna raccolta dati.</td></tr>
+            <tr><th>Formato</th><td>Interfaccia verticale 9:16, pixel art 1-bit + 12 shader, audio 8-bit.</td></tr>
+            <tr><th>Lingue</th><td>12 incluse con cambio immediato: EN, IT, FR, DE, ES, PT-BR, RU, PL, ZH-CN, ZH-TW, JA, KO.</td></tr>
+            <tr><th>App ID</th><td><code>com.playeruption.wheelsofurizen</code></td></tr>
+            <tr><th>Chiavi Review</th><td><a href="mailto:press@playeruption.games">press@playeruption.games</a></td></tr>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>
+          <span data-lang-block="en">Core Mechanics &amp; Angles</span>
+          <span data-lang-block="it">Meccaniche e Punti Chiave</span>
+        </h2>
+
+        <div data-lang-block="en">
+          <ul class="clean">
+            <li><strong>Tactical 3x3 Cylinder Engine:</strong> Read the First-Cylinder Decree, spend Free Will pips to LOCK cylinders before spinning or SHIFT stopped reels up/down by 1 notch, and stack Chains, Blood Wager (x2), and Wrath (x1.5).</li>
+            <li><strong>Anvil Engraving:</strong> Modify the symbols on your brass cylinders mid-run to bend probabilities around your build instead of shuffling cards.</li>
+            <li><strong>5 Strata &amp; Two-Phase Urizen:</strong> Ascend from Ossuary Gearworks to The Shattered Pleroma, fight rotating 2x2 Colossi, solve 10 Gnostic Enigmas, and push through 10 Heresy tiers (I-X) and 4 endings.</li>
+            <li><strong>6 Classes &amp; 84 Relics:</strong> Fixed paper-doll silhouettes with 1H/2H weapon stances, 60 Panoply items across 6 gear slots, and 24 stackable Clockwork Cogs.</li>
+            <li><strong>The Ink Pier &amp; Daily Tide:</strong> Zero-stress 5-cast fishing mode on the same 3 cylinders with a deterministic Daily Tide boon, 70 BPM chiptune theme, and 24 abyssal fish to catalog.</li>
+          </ul>
+        </div>
+
+        <div data-lang-block="it">
+          <ul class="clean">
+            <li><strong>Motore Tattico 3x3 a Cilindri:</strong> Leggi il Decreto del Primo Cilindro, spendi punti Volonta per bloccare (LOCK) i rulli prima del giro o spostarli di una tacca (SHIFT) a rulli fermi, concatenando Catene, Scommessa di Sangue (x2) e Ira (x1.5).</li>
+            <li><strong>Incisione all'Incudine:</strong> Modifica i simboli sui tre cilindri durante la partita per modellare le probabilita attorno alla tua build.</li>
+            <li><strong>5 Strati e Urizen in Due Fasi:</strong> Scala cinque strati meccanici contro Colossi 2x2 a rotazione, 10 Enigmi Gnostici, 10 gradi di Eresia (I-X) e 4 finali.</li>
+            <li><strong>6 Classi e 84 Reliquie:</strong> Pose dedicate per armi 1H/2H e scudi, 60 pezzi di Panoplia su 6 slot equipaggiamento e 24 Ingranaggi impilabili.</li>
+            <li><strong>Il Molo d'Inchiostro:</strong> Modalita pesca da 5 lanci senza pressione sugli stessi tre cilindri, dono Marea Quotidiana deterministico, traccia chiptune a 70 BPM e 24 specie abissali.</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+
+    <section class="panel">
+      <h2>
+        <span data-lang-block="en">Gameplay Footage (1080p MP4)</span>
+        <span data-lang-block="it">Video Gameplay B-Roll (1080p MP4)</span>
+      </h2>
+      <video class="video-box" controls preload="metadata" poster="/assets/feature-graphic-1024x500.png">
+        <source src="/assets/wheels-of-urizen-gameplay-1080p.mp4" type="video/mp4" />
+      </video>
+      <div class="cta-row">
+        <a class="btn cyan" href="/assets/wheels-of-urizen-gameplay-1080p.mp4" download>
+          <span data-lang-block="en">Download Gameplay MP4 (1080p)</span>
+          <span data-lang-block="it">Scarica Video Gameplay MP4 (1080p)</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>
+        <span data-lang-block="en">Key Art &amp; Logos</span>
+        <span data-lang-block="it">Key Art e Loghi</span>
+      </h2>
+      <div class="art-grid">
+        <div class="art-card">
+          <img src="/assets/play-icon-512x512.png" alt="App icon 512x512" width="512" height="512" />
+          <div class="art-meta">
+            <span>Icon 512x512</span>
+            <a class="mini-dl" href="/assets/play-icon-512x512.png" download>PNG</a>
+          </div>
+        </div>
+        <div class="art-card">
+          <img src="/assets/feature-graphic-1024x500.png" alt="Feature graphic 1024x500" width="1024" height="500" />
+          <div class="art-meta">
+            <span>Feature 1024x500</span>
+            <a class="mini-dl" href="/assets/feature-graphic-1024x500.png" download>PNG</a>
+          </div>
+        </div>
+        <div class="art-card">
+          <img src="/assets/itch-cover-630x500.png" alt="itch.io cover 630x500" width="630" height="500" />
+          <div class="art-meta">
+            <span>Cover 630x500</span>
+            <a class="mini-dl" href="/assets/itch-cover-630x500.png" download>PNG</a>
+          </div>
+        </div>
+        <div class="art-card">
+          <img src="/assets/playeruption-logo-400x400.png" alt="playeruption studio logo" width="400" height="400" />
+          <div class="art-meta">
+            <span>Studio 400x400</span>
+            <a class="mini-dl" href="/assets/playeruption-logo-400x400.png" download>PNG</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="gallery-head">
+        <h2>
+          <span data-lang-block="en">Portrait 9:16 Screenshots (1296x2304)</span>
+          <span data-lang-block="it">Screenshot Verticali 9:16 (1296x2304)</span>
+        </h2>
+        <div class="lang-switch" role="group" aria-label="Screenshot language">
+          <button type="button" data-set-shot="en" class="active">EN Set</button>
+          <button type="button" data-set-shot="it">IT Set</button>
+        </div>
+      </div>
+
+      <div class="shot-grid" data-shot-set="en">
+        <figure class="shot-card">
+          <a href="/assets/screenshots/en/01-tactical-triple-conjunction.png" target="_blank" rel="noopener">
+            <img src="/assets/screenshots/en/01-tactical-triple-conjunction.png" alt="Tactical SHIFT and Triple Conjunction against a 2x2 Leviathan" loading="lazy" width="1296" height="2304" />
+          </a>
+          <figcaption>
+            <span>01. Tactical SHIFT and Triple Conjunction against a 2x2 Leviathan</span>
+            <a class="mini-dl" href="/assets/screenshots/en/01-tactical-triple-conjunction.png" download>PNG</a>
+          </figcaption>
+        </figure>
+        <figure class="shot-card">
+          <a href="/assets/screenshots/en/02-urizen-solar-ophanim-boss.png" target="_blank" rel="noopener">
+            <img src="/assets/screenshots/en/02-urizen-solar-ophanim-boss.png" alt="Final clash against Urizen Phase II with LOCK, Wrath x1.5, and 2H stance" loading="lazy" width="1296" height="2304" />
+          </a>
+          <figcaption>
+            <span>02. Final clash against Urizen Phase II with LOCK, Wrath x1.5, and 2H stance</span>
+            <a class="mini-dl" href="/assets/screenshots/en/02-urizen-solar-ophanim-boss.png" download>PNG</a>
+          </figcaption>
+        </figure>
+        <figure class="shot-card">
+          <a href="/assets/screenshots/en/03-6-classes-and-heresy-tiers.png" target="_blank" rel="noopener">
+            <img src="/assets/screenshots/en/03-6-classes-and-heresy-tiers.png" alt="6 playable classes, Astral Loom diorama, and 10 Heresy tiers (I-X)" loading="lazy" width="1296" height="2304" />
+          </a>
+          <figcaption>
+            <span>03. 6 playable classes, Astral Loom diorama, and 10 Heresy tiers (I-X)</span>
+            <a class="mini-dl" href="/assets/screenshots/en/03-6-classes-and-heresy-tiers.png" download>PNG</a>
+          </figcaption>
+        </figure>
+        <figure class="shot-card">
+          <a href="/assets/screenshots/en/04-stratum-map-and-foresight.png" target="_blank" rel="noopener">
+            <img src="/assets/screenshots/en/04-stratum-map-and-foresight.png" alt="Branching Stratum IV map with seed-rolled Boss Foresight and full gear" loading="lazy" width="1296" height="2304" />
+          </a>
+          <figcaption>
+            <span>04. Branching Stratum IV map with seed-rolled Boss Foresight and full gear</span>
+            <a class="mini-dl" href="/assets/screenshots/en/04-stratum-map-and-foresight.png" download>PNG</a>
+          </figcaption>
+        </figure>
+        <figure class="shot-card">
+          <a href="/assets/screenshots/en/05-gnostic-enigma-event.png" target="_blank" rel="noopener">
+            <img src="/assets/screenshots/en/05-gnostic-enigma-event.png" alt="Gnostic Enigma event (Tribunal of Scales) with risk-reward choices" loading="lazy" width="1296" height="2304" />
+          </a>
+          <figcaption>
+            <span>05. Gnostic Enigma event (Tribunal of Scales) with risk-reward choices</span>
+            <a class="mini-dl" href="/assets/screenshots/en/05-gnostic-enigma-event.png" download>PNG</a>
+          </figcaption>
+        </figure>
+        <figure class="shot-card">
+          <a href="/assets/screenshots/en/06-panoply-archive-84-relics.png" target="_blank" rel="noopener">
+            <img src="/assets/screenshots/en/06-panoply-archive-84-relics.png" alt="Archive of 84 relics rendered with 12 multi-tone topological shaders" loading="lazy" width="1296" height="2304" />
+          </a>
+          <figcaption>
+            <span>06. Archive of 84 relics rendered with 12 multi-tone topological shaders</span>
+            <a class="mini-dl" href="/assets/screenshots/en/06-panoply-archive-84-relics.png" download>PNG</a>
+          </figcaption>
+        </figure>
+        <figure class="shot-card">
+          <a href="/assets/screenshots/en/07-ink-pier-abyssal-fishing.png" target="_blank" rel="noopener">
+            <img src="/assets/screenshots/en/07-ink-pier-abyssal-fishing.png" alt="The Ink Pier: calm 5-cast 3-cylinder fishing mode and Abyssal Ichthyology" loading="lazy" width="1296" height="2304" />
+          </a>
+          <figcaption>
+            <span>07. The Ink Pier: calm 5-cast 3-cylinder fishing mode and Abyssal Ichthyology</span>
+            <a class="mini-dl" href="/assets/screenshots/en/07-ink-pier-abyssal-fishing.png" download>PNG</a>
+          </figcaption>
+        </figure>
+      </div>
+      <div class="shot-grid" data-shot-set="it">
+        <figure class="shot-card">
+          <a href="/assets/screenshots/it/01-tactical-triple-conjunction.png" target="_blank" rel="noopener">
+            <img src="/assets/screenshots/it/01-tactical-triple-conjunction.png" alt="SHIFT tattico e Tripla Congiunzione contro il Leviatano 2x2" loading="lazy" width="1296" height="2304" />
+          </a>
+          <figcaption>
+            <span>01. SHIFT tattico e Tripla Congiunzione contro il Leviatano 2x2</span>
+            <a class="mini-dl" href="/assets/screenshots/it/01-tactical-triple-conjunction.png" download>PNG</a>
+          </figcaption>
+        </figure>
+        <figure class="shot-card">
+          <a href="/assets/screenshots/it/02-urizen-solar-ophanim-boss.png" target="_blank" rel="noopener">
+            <img src="/assets/screenshots/it/02-urizen-solar-ophanim-boss.png" alt="Scontro finale contro Urizen Fase II con LOCK, Ira x1.5 e arma a due mani" loading="lazy" width="1296" height="2304" />
+          </a>
+          <figcaption>
+            <span>02. Scontro finale contro Urizen Fase II con LOCK, Ira x1.5 e arma a due mani</span>
+            <a class="mini-dl" href="/assets/screenshots/it/02-urizen-solar-ophanim-boss.png" download>PNG</a>
+          </figcaption>
+        </figure>
+        <figure class="shot-card">
+          <a href="/assets/screenshots/it/03-6-classes-and-heresy-tiers.png" target="_blank" rel="noopener">
+            <img src="/assets/screenshots/it/03-6-classes-and-heresy-tiers.png" alt="6 classi giocabili, diorama Telaio Astrale e 10 gradi di Eresia (I-X)" loading="lazy" width="1296" height="2304" />
+          </a>
+          <figcaption>
+            <span>03. 6 classi giocabili, diorama Telaio Astrale e 10 gradi di Eresia (I-X)</span>
+            <a class="mini-dl" href="/assets/screenshots/it/03-6-classes-and-heresy-tiers.png" download>PNG</a>
+          </figcaption>
+        </figure>
+        <figure class="shot-card">
+          <a href="/assets/screenshots/it/04-stratum-map-and-foresight.png" target="_blank" rel="noopener">
+            <img src="/assets/screenshots/it/04-stratum-map-and-foresight.png" alt="Mappa ramificata dello Strato IV con Prescienza del Boss e build completa" loading="lazy" width="1296" height="2304" />
+          </a>
+          <figcaption>
+            <span>04. Mappa ramificata dello Strato IV con Prescienza del Boss e build completa</span>
+            <a class="mini-dl" href="/assets/screenshots/it/04-stratum-map-and-foresight.png" download>PNG</a>
+          </figcaption>
+        </figure>
+        <figure class="shot-card">
+          <a href="/assets/screenshots/it/05-gnostic-enigma-event.png" target="_blank" rel="noopener">
+            <img src="/assets/screenshots/it/05-gnostic-enigma-event.png" alt="Enigma Gnostico (Tribunale delle Bilance) con scelte rischio e ricompensa" loading="lazy" width="1296" height="2304" />
+          </a>
+          <figcaption>
+            <span>05. Enigma Gnostico (Tribunale delle Bilance) con scelte rischio e ricompensa</span>
+            <a class="mini-dl" href="/assets/screenshots/it/05-gnostic-enigma-event.png" download>PNG</a>
+          </figcaption>
+        </figure>
+        <figure class="shot-card">
+          <a href="/assets/screenshots/it/06-panoply-archive-84-relics.png" target="_blank" rel="noopener">
+            <img src="/assets/screenshots/it/06-panoply-archive-84-relics.png" alt="Archivio di 84 reliquie con i 12 shader topologici multi-tono" loading="lazy" width="1296" height="2304" />
+          </a>
+          <figcaption>
+            <span>06. Archivio di 84 reliquie con i 12 shader topologici multi-tono</span>
+            <a class="mini-dl" href="/assets/screenshots/it/06-panoply-archive-84-relics.png" download>PNG</a>
+          </figcaption>
+        </figure>
+        <figure class="shot-card">
+          <a href="/assets/screenshots/it/07-ink-pier-abyssal-fishing.png" target="_blank" rel="noopener">
+            <img src="/assets/screenshots/it/07-ink-pier-abyssal-fishing.png" alt="Il Molo d Inchiostro: pesca a 3 cilindri e archivio di ittiofauna abissale" loading="lazy" width="1296" height="2304" />
+          </a>
+          <figcaption>
+            <span>07. Il Molo d Inchiostro: pesca a 3 cilindri e archivio di ittiofauna abissale</span>
+            <a class="mini-dl" href="/assets/screenshots/it/07-ink-pier-abyssal-fishing.png" download>PNG</a>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>
+        <span data-lang-block="en">Creator Permission &amp; Credits</span>
+        <span data-lang-block="it">Permessi Creator e Crediti</span>
+      </h2>
+      <div data-lang-block="en">
+        <p style="margin-top:0;font-size:13.5px;color:#dce2ee;">
+          <strong>Monetization &amp; Streaming Permission:</strong> playeruption grants full permission to content creators, journalists, and curators to publish, stream, and monetize gameplay videos, Shorts, TikToks, and reviews of Wheels of Urizen.
+        </p>
+        <ul class="clean">
+          <li><strong>Pixel Art Tileset:</strong> "Urizen 1Bit Tileset" by <a style="color:var(--gold)" href="https://itch.io/profile/vurmux" target="_blank" rel="noopener">vurmux</a>.</li>
+          <li><strong>Fishing Pier Tiles:</strong> Adapted from "Mini Medieval" by <a style="color:var(--gold)" href="https://v3x3d.itch.io/mini-medieval" target="_blank" rel="noopener">VEXED (V3X3D)</a> under CC BY 4.0.</li>
+        </ul>
+      </div>
+      <div data-lang-block="it">
+        <p style="margin-top:0;font-size:13.5px;color:#dce2ee;">
+          <strong>Permesso Streaming e Monetizzazione:</strong> playeruption autorizza liberamente creator, giornalisti e curatori a pubblicare, trasmettere e monetizzare video gameplay, Shorts, TikTok e recensioni di Wheels of Urizen.
+        </p>
+        <ul class="clean">
+          <li><strong>Tileset Pixel Art:</strong> "Urizen 1Bit Tileset" di <a style="color:var(--gold)" href="https://itch.io/profile/vurmux" target="_blank" rel="noopener">vurmux</a>.</li>
+          <li><strong>Tile del Molo:</strong> Adattati da "Mini Medieval" di <a style="color:var(--gold)" href="https://v3x3d.itch.io/mini-medieval" target="_blank" rel="noopener">VEXED (V3X3D)</a> su licenza CC BY 4.0.</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer>
+      <div>playeruption · <a href="mailto:press@playeruption.games">press@playeruption.games</a></div>
+      <div><a href="/">Home</a> · <a href="/privacy/">Privacy Policy</a></div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var html = document.documentElement;
+      var langBtns = document.querySelectorAll('[data-set-lang]');
+      var shotBtns = document.querySelectorAll('[data-set-shot]');
+      var shotTouched = false;
+
+      function applyShotLang(lang) {
+        var next = lang === 'it' ? 'it' : 'en';
+        html.setAttribute('data-shot-lang', next);
+        shotBtns.forEach(function (b) {
+          b.classList.toggle('active', b.getAttribute('data-set-shot') === next);
+        });
+      }
+
+      function applyUiLang(lang) {
+        var next = lang === 'it' ? 'it' : 'en';
+        html.setAttribute('data-ui-lang', next);
+        html.setAttribute('lang', next);
+        langBtns.forEach(function (b) {
+          b.classList.toggle('active', b.getAttribute('data-set-lang') === next);
+        });
+        if (!shotTouched) {
+          applyShotLang(next);
+        }
+      }
+
+      var paramLang = new URLSearchParams(window.location.search).get('lang');
+      applyUiLang(paramLang === 'it' ? 'it' : 'en');
+
+      langBtns.forEach(function (b) {
+        b.addEventListener('click', function () {
+          applyUiLang(b.getAttribute('data-set-lang'));
+        });
+      });
+
+      shotBtns.forEach(function (b) {
+        b.addEventListener('click', function () {
+          shotTouched = true;
+          applyShotLang(b.getAttribute('data-set-shot'));
+        });
+      });
+
+      var copyBtn = document.getElementById('copy-pitch-btn');
+      var copyStatus = document.getElementById('copy-status');
+      if (copyBtn) {
+        copyBtn.addEventListener('click', function () {
+          var lang = html.getAttribute('data-ui-lang') === 'it' ? 'it' : 'en';
+          var text = lang === 'it'
+            ? 'Wheels of Urizen (playeruption) | RPG roguelike tattico a 3 cilindri | €0.99 su Google Play, zero ads, zero IAP, 100% offline, 12 lingue | Play: https://play.google.com/store/apps/details?id=com.playeruption.wheelsofurizen | Demo Browser: https://playeruption.itch.io/wheels-of-urizen | Press Kit: https://playeruption.games/press/'
+            : 'Wheels of Urizen (playeruption) | Tactical 3-cylinder clockwork roguelike RPG | €0.99 on Google Play, zero ads, zero IAP, 100% offline, 12 languages | Play: https://play.google.com/store/apps/details?id=com.playeruption.wheelsofurizen | Browser Demo: https://playeruption.itch.io/wheels-of-urizen | Press Kit: https://playeruption.games/press/';
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function () {
+              copyStatus.textContent = lang === 'it' ? 'Copiato.' : 'Copied.';
+              setTimeout(function () { copyStatus.textContent = ''; }, 2400);
+            });
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

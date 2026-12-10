@@ -1,0 +1,61 @@
+WHEELS OF URIZEN - PRESS FACT SHEET (EN / IT)
+================================================
+
+[ENGLISH]
+Title:          Wheels of Urizen (v1.0.1)
+Developer:      playeruption (Italy)
+Release:        Out Now (2026-12)
+App ID:         com.playeruption.wheelsofurizen
+Genre:          Tactical Clockwork Roguelike RPG / 3-Cylinder Deckbuilder
+Price:          €0.99 / $0.99 (Paid upfront. Zero ads, zero IAP, zero timers)
+Platforms:      Android (Google Play) + Free HTML5 Browser Demo (itch.io, PC & mobile)
+Offline:        100% offline with local device save persistence
+Format:         Portrait 9:16 mobile UI, 1-bit pixel art + 12 multi-tone shaders
+Languages (12): EN, IT, FR, DE, ES, PT-BR, RU, PL, ZH-CN, ZH-TW, JA, KO
+
+Two-Line Pitch:
+Spin, LOCK, and SHIFT three brass cylinders by one notch with Free Will pips to turn a bad roll into a lethal combo across five clockwork strata. Forge new faces onto your reels at the Anvil, collect 84 relics across 6 classes, and take a break at The Ink Pier to fish 24 abyssal specimens.
+
+Links:
+- Google Play:  https://play.google.com/store/apps/details?id=com.playeruption.wheelsofurizen
+- Browser Demo: https://playeruption.itch.io/wheels-of-urizen
+- Press Kit:    https://playeruption.games/press/
+- Privacy:      https://playeruption.games/privacy/
+- Contact:      press@playeruption.games
+
+Key Systems:
+- Tactical 3-Cylinder x 3-Row Engine: First-Cylinder Decree, Twin/Triple Conjunctions, Chains, Blood Wager (x2), Wrath (x1.5), and Anvil cylinder engraving.
+- Free Will Manipulation: LOCK reels before spinning or SHIFT stopped reels up/down by 1 notch after the spin.
+- 5 Strata & Two-Phase Final Clash: Ossuary Gearworks, Aether Alembic, The Pelagic Ink, Choir of the Archons, The Shattered Pleroma, rotating 2x2 Colossi, 10 Gnostic Enigmas, and two-phase URIZEN.
+- Replayability: 6 playable classes with 1H/2H weapon stances, 60 Panoply gear items, 24 stackable Cogs, 10 Heresy tiers (I-X), and 4 endings.
+- The Ink Pier: Zero-stress 5-cast fishing mode on the same 3 cylinders with deterministic Daily Tide boon and 24 Abyssal Ichthyology specimens.
+
+Creator & Press Permission:
+Creators, journalists, and curators may capture, stream, and monetize gameplay footage, screenshots, and reviews freely.
+
+
+[ITALIANO]
+Titolo:         Wheels of Urizen (v1.0.1)
+Sviluppatore:   playeruption (Italia)
+Uscita:         Disponibile ora (2026-12)
+App ID:         com.playeruption.wheelsofurizen
+Genere:         RPG Roguelike Tattico a 3 Cilindri / Deckbuilder Meccanico
+Prezzo:         €0.99 / $0.99 (Acquisto singolo. Zero pubblicita, zero IAP, zero timer)
+Piattaforme:    Android (Google Play) + Demo HTML5 gratuita su browser (itch.io, PC e mobile)
+Modalita:       100% offline con salvataggi locali su dispositivo
+Formato:        Verticale 9:16, pixel art 1-bit + 12 shader multi-tono e audio chiptune 8-bit
+Lingue (12):    EN, IT, FR, DE, ES, PT-BR, RU, PL, ZH-CN, ZH-TW, JA, KO
+
+Pitch in 2 Righe:
+Gira, blocca (LOCK) e sposta di una tacca (SHIFT) tre cilindri d ottone usando i punti Volonta per trasformare un tiro perso in una Tripla Congiunzione attraverso cinque strati meccanici. Incidi nuove facce all Incudine, equipaggia 84 reliquie su 6 classi e rilassati al Molo d Inchiostro pescando 24 specie abissali.
+
+Link Rapidi:
+- Google Play:  https://play.google.com/store/apps/details?id=com.playeruption.wheelsofurizen
+- Demo Browser: https://playeruption.itch.io/wheels-of-urizen
+- Press Kit:    https://playeruption.games/press/
+- Privacy:      https://playeruption.games/privacy/
+- Contatto:     press@playeruption.games
+
+Credits:
+- Urizen 1Bit Tileset by vurmux (https://itch.io/profile/vurmux)
+- Mini Medieval pier tiles adapted from VEXED (https://v3x3d.itch.io/mini-medieval, CC BY 4.0)
