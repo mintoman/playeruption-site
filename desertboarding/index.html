@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en" data-ui-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0a0c12" />
+  <title>Desert Boarding · playeruption</title>
+  <meta name="description" content="Desert Boarding is a minimalist endless physics sandboarding game for Android with 84 cosmetics, 31 achievements, and fair optional ads." />
+  <link rel="canonical" href="https://playeruption.games/desertboarding/" />
+  <link rel="icon" type="image/png" href="/desertboarding/assets/play-icon-512x512.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Desert Boarding · playeruption" />
+  <meta property="og:description" content="Endless dunes, big flips, 84 cosmetics, and 31 achievements on Android." />
+  <meta property="og:url" content="https://playeruption.games/desertboarding/" />
+  <meta property="og:image" content="https://playeruption.games/desertboarding/assets/feature-graphic-1024x500.png" />
+  <style>
+  :root {
+    --bg: #0a0c12;
+    --panel: #10141f;
+    --panel-inner: #0b0e15;
+    --border: #2a3246;
+    --cyan: #00c8ff;
+    --crimson: #ff283c;
+    --gold: #ffcb3d;
+    --sand: #f2c98f;
+    --mint: #47e88a;
+    --text: #e8ecf4;
+    --muted: #98a3ba;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(circle at 50% 0%, #151b2b 0%, var(--bg) 58%);
+    color: var(--text);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    line-height: 1.6;
+  }
+  .split-rule {
+    height: 4px;
+    display: flex;
+  }
+  .split-rule span { flex: 1; }
+  .split-rule span:first-child { background: var(--cyan); }
+  .split-rule span:last-child { background: var(--crimson); }
+  .wrap {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 24px 16px 60px;
+  }
+  header.topbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--border);
+  }
+  .brand-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: inherit;
+  }
+  .brand-row img {
+    width: 48px;
+    height: 48px;
+    border: 1px solid var(--border);
+    display: block;
+  }
+  .brand-name {
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    color: #fff;
+  }
+  .brand-sub { font-size: 12px; color: var(--muted); }
+  .crumb {
+    font-size: 12.5px;
+    color: var(--cyan);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .crumb a { color: var(--cyan); text-decoration: none; }
+  .crumb a:hover { text-decoration: underline; }
+  .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .nav-link {
+    color: var(--cyan);
+    text-decoration: none;
+    font-size: 12.5px;
+    padding: 6px 10px;
+    border: 1px solid var(--border);
+    background: var(--panel-inner);
+  }
+  .nav-link:hover { border-color: var(--cyan); }
+  .lang-switch {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    background: var(--panel-inner);
+  }
+  .lang-switch button {
+    background: transparent;
+    color: var(--muted);
+    border: 0;
+    padding: 6px 11px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .lang-switch button.active {
+    background: #1d273b;
+    color: var(--gold);
+  }
+  .card {
+    margin-top: 22px;
+    background: var(--panel);
+    border: 2px solid var(--border);
+    padding: 22px;
+  }
+  .eyebrow {
+    font-size: 11.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--cyan);
+    margin-bottom: 6px;
+  }
+  .eyebrow.sand { color: var(--sand); }
+  h1 {
+    margin: 0 0 8px;
+    font-size: clamp(23px, 4vw, 31px);
+    color: var(--gold);
+    line-height: 1.2;
+  }
+  h2 {
+    margin: 0 0 12px;
+    font-size: 14.5px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--cyan);
+  }
+  h3 {
+    margin: 18px 0 8px;
+    font-size: 14px;
+    color: var(--gold);
+  }
+  .hero-img {
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--border);
+    display: block;
+    margin: 14px 0;
+  }
+  .hero-head {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .hero-icon {
+    width: 84px;
+    height: 84px;
+    border: 2px solid var(--border);
+    border-radius: 14px;
+    flex: none;
+  }
+  .badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 12px 0 16px;
+  }
+  .badge {
+    font-size: 11.5px;
+    padding: 3px 9px;
+    border: 1px solid var(--border);
+    background: var(--panel-inner);
+    color: var(--text);
+  }
+  .badge.ok { border-color: var(--mint); color: var(--mint); }
+  .badge.warn { border-color: var(--sand); color: var(--sand); }
+  p { margin: 0 0 12px; color: #d6deed; font-size: 13.5px; }
+  .pitch {
+    margin: 16px 0;
+    padding: 13px 16px;
+    background: var(--panel-inner);
+    border-left: 3px solid var(--sand);
+    font-size: 13.5px;
+    color: #f0f4fc;
+  }
+  .cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 16px;
+  }
+  .btn {
+    display: inline-block;
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 10px 15px;
+    border: 2px solid var(--border);
+    background: var(--panel-inner);
+    color: var(--text);
+    cursor: pointer;
+  }
+  .btn.primary { border-color: var(--gold); color: #090b10; background: var(--gold); }
+  .btn.sand { border-color: var(--sand); color: #0e0e12; background: var(--sand); }
+  .btn.cyan { border-color: var(--cyan); color: var(--cyan); }
+  .btn.disabled { opacity: 0.58; cursor: default; pointer-events: none; }
+  .btn:hover { opacity: 0.9; }
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 18px;
+  }
+  .games-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 18px;
+    margin-top: 22px;
+  }
+  .games-grid .card { margin-top: 0; display: flex; flex-direction: column; }
+  .games-grid .card .cta-row { margin-top: auto; padding-top: 12px; }
+  .fact-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  .fact-table th, .fact-table td {
+    padding: 8px 6px;
+    border-bottom: 1px solid #1e2434;
+    text-align: left;
+    vertical-align: top;
+  }
+  .fact-table th { width: 34%; color: var(--muted); font-weight: 600; }
+  .fact-table a { color: var(--gold); }
+  ul.clean { margin: 0; padding-left: 18px; font-size: 13px; color: #dce2ee; }
+  ul.clean li { margin-bottom: 8px; }
+  ul.clean strong { color: var(--sand); }
+  .art-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+  }
+  .art-card {
+    background: var(--panel-inner);
+    border: 1px solid var(--border);
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: space-between;
+  }
+  .art-card img {
+    width: 100%;
+    height: 118px;
+    object-fit: contain;
+    background: #05070b;
+    border: 1px solid #1f2636;
+  }
+  .art-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    font-size: 11.5px;
+    color: var(--muted);
+  }
+  .mini-dl {
+    color: var(--gold);
+    text-decoration: none;
+    border: 1px solid var(--gold);
+    padding: 2px 7px;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .mini-dl:hover { background: var(--gold); color: #050608; }
+  .gallery-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .gallery-head h2 { margin: 0; }
+  .shot-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 14px;
+  }
+  .shot-grid.landscape {
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  }
+  .shot-card {
+    margin: 0;
+    background: var(--panel-inner);
+    border: 1px solid var(--border);
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .shot-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 1px solid #1f2636;
+  }
+  .shot-card figcaption {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 11.5px;
+    color: #cdd5e6;
+    line-height: 1.4;
+  }
+  footer {
+    margin-top: 28px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  footer a { color: var(--gold); }
+  [data-lang-block="it"] { display: none; }
+  html[data-ui-lang="it"] [data-lang-block="en"] { display: none; }
+  html[data-ui-lang="it"] [data-lang-block="it"] { display: block; }
+  html[data-ui-lang="it"] span[data-lang-block="it"],
+  html[data-ui-lang="en"] span[data-lang-block="en"] { display: inline; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+  <div class="split-rule" aria-hidden="true"><span></span><span></span></div>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="crumb"><a href="/">playeruption</a> / desertboarding</div>
+      <div class="nav-right">
+        <a class="nav-link" href="/desertboarding/press/">Press Kit</a>
+        <a class="nav-link" href="/desertboarding/privacy/">Privacy</a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-set-lang="en" class="active">EN</button>
+          <button type="button" data-set-lang="it">IT</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="card">
+        <div class="hero-head">
+          <img class="hero-icon" src="/desertboarding/assets/play-icon-512x512.png" alt="Desert Boarding icon" width="84" height="84" />
+          <div>
+            <div class="eyebrow sand">
+              <span data-lang-block="en">Android Release Coming Soon · v1.0.0</span>
+              <span data-lang-block="it">In Arrivo su Android · v1.0.0</span>
+            </div>
+            <h1>Desert Boarding</h1>
+            <div class="brand-sub">endless dunes · big flips</div>
+          </div>
+        </div>
+
+        <img class="hero-img" src="/desertboarding/assets/feature-graphic-1024x500.png" alt="Desert Boarding feature graphic" width="1024" height="500" />
+
+        <div class="badges">
+          <span class="badge ok">Free to Play</span>
+          <span class="badge warn">Desert Pass €2.49</span>
+          <span class="badge">84 Cosmetics</span>
+          <span class="badge">31 Achievements</span>
+          <span class="badge">12 Languages</span>
+          <span class="badge">Portrait &amp; Landscape</span>
+        </div>
+
+        <div data-lang-block="en">
+          <p class="pitch">Fling yourself across endlessly generated dunes with snappy one-finger physics. Tuck mid-air for double and triple flips, sink clean one-shots, and customize your boarder with 84 cosmetics across 5 categories.</p>
+        </div>
+        <div data-lang-block="it">
+          <p class="pitch">Lanciati tra dune procedurali infinite con fisica reattiva a un dito. Chiudi doppi e tripli flip in aria, centra one-shot puliti e personalizza il tuo rider con 84 cosmetici divisi in 5 categorie.</p>
+        </div>
+
+        <div class="cta-row">
+          <span class="btn sand disabled"><span data-lang-block="en">Google Play · Coming Soon</span><span data-lang-block="it">Google Play · In Arrivo</span></span>
+          <a class="btn cyan" href="/desertboarding/press/">
+            <span data-lang-block="en">Press Kit &amp; Screenshots</span>
+            <span data-lang-block="it">Press Kit e Screenshot</span>
+          </a>
+          <a class="btn" href="/desertboarding/privacy/">Privacy Policy</a>
+        </div>
+      </section>
+
+      <section class="grid-2">
+        <div class="card">
+          <h2>
+            <span data-lang-block="en">Fair Hybrid Monetization</span>
+            <span data-lang-block="it">Monetizzazione Ibrida Corretta</span>
+          </h2>
+          <div data-lang-block="en">
+            <ul class="clean">
+              <li><strong>Zero ads for the first 12 holes:</strong> jump straight in uninterrupted.</li>
+              <li><strong>Fairness Rule:</strong> watching any optional rewarded video resets the interstitial timer.</li>
+              <li><strong>3 contextual rewards:</strong> milestone ×3 bonus, smart shop top-up, and 5-hole Tier-3 item trials.</li>
+              <li><strong>Desert Pass (€2.49 one-time):</strong> zero interstitials forever, permanent ×2 coins, +1,500 coins, animated Golden Dune board, and all 5 video-unlock items.</li>
+            </ul>
+          </div>
+          <div data-lang-block="it">
+            <ul class="clean">
+              <li><strong>Zero pubblicità per le prime 12 buche:</strong> inizia a giocare senza interruzioni.</li>
+              <li><strong>Fairness Rule:</strong> ogni video premiato opzionale azzera il timer dell'interstitial.</li>
+              <li><strong>3 reward contestuali:</strong> bonus ×3 sulle milestone, top-up intelligente nello Shop e prova 5 buche sugli oggetti Tier-3.</li>
+              <li><strong>Desert Pass (€2.49 unico):</strong> niente interstitial per sempre, monete ×2 permanenti, +1.500 monete, tavola animata Golden Dune e tutti i 5 cosmetici video-unlock.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>
+            <span data-lang-block="en">Highlights</span>
+            <span data-lang-block="it">Caratteristiche</span>
+          </h2>
+          <div data-lang-block="en">
+            <ul class="clean">
+              <li><strong>240Hz physics loop</strong> with slow-motion flip landings and subtle haptics.</li>
+              <li><strong>Procedural shifting palettes:</strong> every hole blends into a fresh desert sky.</li>
+              <li><strong>Offline-first local saves:</strong> no accounts, no cloud lock-in.</li>
+              <li><strong>Free rotation:</strong> play comfortably in portrait or landscape.</li>
+            </ul>
+          </div>
+          <div data-lang-block="it">
+            <ul class="clean">
+              <li><strong>Fisica a 240Hz</strong> con slow-motion all'atterraggio dei flip e feedback aptico.</li>
+              <li><strong>Palette procedurali:</strong> ogni buca sfuma in un cielo desertico diverso.</li>
+              <li><strong>Salvataggi locali offline:</strong> nessun account richiesto.</li>
+              <li><strong>Rotazione libera:</strong> gioca comodamente sia in verticale che in orizzontale.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div><a href="/">← playeruption.games</a> · <a href="mailto:press@playeruption.games">press@playeruption.games</a></div>
+      <div><a href="/desertboarding/press/">Press Kit</a> · <a href="/desertboarding/privacy/">Privacy Policy</a></div>
+    </footer>
+  </div>
+  
+  <script>
+    (function () {
+      var html = document.documentElement;
+      var btns = document.querySelectorAll('[data-set-lang]');
+      function applyLang(lang) {
+        var next = lang === 'it' ? 'it' : 'en';
+        html.setAttribute('data-ui-lang', next);
+        html.setAttribute('lang', next);
+        btns.forEach(function (b) {
+          b.classList.toggle('active', b.getAttribute('data-set-lang') === next);
+        });
+      }
+      var paramLang = new URLSearchParams(window.location.search).get('lang');
+      applyLang(paramLang === 'it' ? 'it' : 'en');
+      btns.forEach(function (b) {
+        b.addEventListener('click', function () {
+          applyLang(b.getAttribute('data-set-lang'));
+        });
+      });
+    })();
+  </script>
+
+</body>
+</html>

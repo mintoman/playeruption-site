@@ -1,0 +1,56 @@
+DESERT BOARDING - PRESS FACT SHEET (EN / IT)
+==============================================
+
+[ENGLISH]
+Title:          Desert Boarding (v1.0.0)
+Developer:      playeruption (Italy)
+Release:        Coming Soon (2026-12)
+App ID:         com.playeruption.desertboarding
+Genre:          Minimalist Endless Physics Sandboarding Arcade
+Price:          Free-to-play (soft ads) · Optional Desert Pass €2.49 / $2.49 one-time IAP
+Platforms:      Android (Google Play) — Portrait & Landscape (free rotation)
+Offline:        100% playable offline with local device save persistence
+Languages:      12 (EN, IT, FR, DE, ES, PT-BR, RU, PL, ZH-CN, ZH-TW, JA, KO)
+
+Two-Line Pitch:
+Fling yourself across endlessly generated dunes with one-finger drag-to-aim physics, tuck mid-air to chain flips and combos, and chase one-shots across shifting desert palettes. Collect coins to unlock 84 cosmetics and 31 achievements, with fair optional ads or a one-time Desert Pass.
+
+Links:
+- Landing Page: https://playeruption.games/desertboarding/
+- Press Kit:    https://playeruption.games/desertboarding/press/
+- Privacy:      https://playeruption.games/desertboarding/privacy/
+- Google Play:  Coming soon on Google Play (com.playeruption.desertboarding)
+- Studio Hub:   https://playeruption.games/
+- Contact:      press@playeruption.games
+
+Key Features:
+- Pure Endless Procedural Dunes: Deterministic seed (SEED 20261219) generating infinitely varied slopes, launch lips, and palettes.
+- Snappy 240Hz Physics: Smooth drag-to-aim launch, mid-air spin & tuck control, dust puffs, slow-mo flip landings, and haptics.
+- 84 Cosmetics & 31 Achievements: 3-tier shop (boards, jackets, hats, eyewear, trails), animated prestige items, 5 video-unlock items, and 3 achievement exclusives.
+- Player-Friendly Hybrid Monetization: Zero ads for the first 12 holes, soft skippable interstitials every 8 holes with 150s cooldown, contextual optional rewarded videos (milestone x3, smart top-up, 5-hole Tier-3 trial), and Fairness Rule (watching any rewarded video resets the interstitial timer).
+- Desert Pass (€2.49 one-time): Removes interstitials forever, grants permanent x2 coins, +1,500 coins, exclusive animated Golden Dune board, and unlocks all 5 video-only cosmetics. Restores cleanly via Google Play Billing.
+
+Creator & Press Permission:
+Creators, journalists, and curators may capture, stream, and monetize gameplay footage, screenshots, and reviews freely.
+
+
+[ITALIANO]
+Titolo:         Desert Boarding (v1.0.0)
+Sviluppatore:   playeruption (Italia)
+Uscita:         In arrivo (2026-12)
+App ID:         com.playeruption.desertboarding
+Genere:         Arcade Minimalista di Sandboarding Fisico Infinito
+Prezzo:         Gratuito (pubblicita soft) · Desert Pass opzionale €2.49 / $2.49 (acquisto unico)
+Piattaforme:    Android (Google Play) — Rotazione libera Portrait & Landscape
+Offline:        100% giocabile offline con salvataggi locali sul dispositivo
+
+Pitch in 2 Righe:
+Lanciati tra dune procedurali infinite con fisica drag-to-aim a un dito, chiudi flip e combo in aria e centra one-shot attraverso palette desertiche sempre diverse. Accumula monete per sbloccare 84 cosmetici e 31 achievement, con annunci opzionali rispettosi o il Desert Pass unico.
+
+Link Rapidi:
+- Pagina Gioco: https://playeruption.games/desertboarding/
+- Press Kit:    https://playeruption.games/desertboarding/press/
+- Privacy:      https://playeruption.games/desertboarding/privacy/
+- Google Play:  Coming soon on Google Play (com.playeruption.desertboarding)
+- Studio Hub:   https://playeruption.games/
+- Contatto:     press@playeruption.games

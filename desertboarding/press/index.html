@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en" data-ui-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0a0c12" />
+  <title>Desert Boarding · Press Kit | playeruption</title>
+  <meta name="description" content="Official press kit for Desert Boarding: minimalist endless physics sandboarding game on Android by playeruption." />
+  <link rel="canonical" href="https://playeruption.games/desertboarding/press/" />
+  <link rel="icon" type="image/png" href="/desertboarding/assets/play-icon-512x512.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Desert Boarding · Press Kit" />
+  <meta property="og:description" content="Fact sheet, key art, portrait and landscape screenshots, and downloadable press ZIP for Desert Boarding." />
+  <meta property="og:url" content="https://playeruption.games/desertboarding/press/" />
+  <meta property="og:image" content="https://playeruption.games/desertboarding/assets/feature-graphic-1024x500.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <style>
+  :root {
+    --bg: #0a0c12;
+    --panel: #10141f;
+    --panel-inner: #0b0e15;
+    --border: #2a3246;
+    --cyan: #00c8ff;
+    --crimson: #ff283c;
+    --gold: #ffcb3d;
+    --sand: #f2c98f;
+    --mint: #47e88a;
+    --text: #e8ecf4;
+    --muted: #98a3ba;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(circle at 50% 0%, #151b2b 0%, var(--bg) 58%);
+    color: var(--text);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    line-height: 1.6;
+  }
+  .split-rule {
+    height: 4px;
+    display: flex;
+  }
+  .split-rule span { flex: 1; }
+  .split-rule span:first-child { background: var(--cyan); }
+  .split-rule span:last-child { background: var(--crimson); }
+  .wrap {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 24px 16px 60px;
+  }
+  header.topbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--border);
+  }
+  .brand-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: inherit;
+  }
+  .brand-row img {
+    width: 48px;
+    height: 48px;
+    border: 1px solid var(--border);
+    display: block;
+  }
+  .brand-name {
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    color: #fff;
+  }
+  .brand-sub { font-size: 12px; color: var(--muted); }
+  .crumb {
+    font-size: 12.5px;
+    color: var(--cyan);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .crumb a { color: var(--cyan); text-decoration: none; }
+  .crumb a:hover { text-decoration: underline; }
+  .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .nav-link {
+    color: var(--cyan);
+    text-decoration: none;
+    font-size: 12.5px;
+    padding: 6px 10px;
+    border: 1px solid var(--border);
+    background: var(--panel-inner);
+  }
+  .nav-link:hover { border-color: var(--cyan); }
+  .lang-switch {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    background: var(--panel-inner);
+  }
+  .lang-switch button {
+    background: transparent;
+    color: var(--muted);
+    border: 0;
+    padding: 6px 11px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .lang-switch button.active {
+    background: #1d273b;
+    color: var(--gold);
+  }
+  .card {
+    margin-top: 22px;
+    background: var(--panel);
+    border: 2px solid var(--border);
+    padding: 22px;
+  }
+  .eyebrow {
+    font-size: 11.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--cyan);
+    margin-bottom: 6px;
+  }
+  .eyebrow.sand { color: var(--sand); }
+  h1 {
+    margin: 0 0 8px;
+    font-size: clamp(23px, 4vw, 31px);
+    color: var(--gold);
+    line-height: 1.2;
+  }
+  h2 {
+    margin: 0 0 12px;
+    font-size: 14.5px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--cyan);
+  }
+  h3 {
+    margin: 18px 0 8px;
+    font-size: 14px;
+    color: var(--gold);
+  }
+  .hero-img {
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--border);
+    display: block;
+    margin: 14px 0;
+  }
+  .hero-head {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .hero-icon {
+    width: 84px;
+    height: 84px;
+    border: 2px solid var(--border);
+    border-radius: 14px;
+    flex: none;
+  }
+  .badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 12px 0 16px;
+  }
+  .badge {
+    font-size: 11.5px;
+    padding: 3px 9px;
+    border: 1px solid var(--border);
+    background: var(--panel-inner);
+    color: var(--text);
+  }
+  .badge.ok { border-color: var(--mint); color: var(--mint); }
+  .badge.warn { border-color: var(--sand); color: var(--sand); }
+  p { margin: 0 0 12px; color: #d6deed; font-size: 13.5px; }
+  .pitch {
+    margin: 16px 0;
+    padding: 13px 16px;
+    background: var(--panel-inner);
+    border-left: 3px solid var(--sand);
+    font-size: 13.5px;
+    color: #f0f4fc;
+  }
+  .cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 16px;
+  }
+  .btn {
+    display: inline-block;
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 10px 15px;
+    border: 2px solid var(--border);
+    background: var(--panel-inner);
+    color: var(--text);
+    cursor: pointer;
+  }
+  .btn.primary { border-color: var(--gold); color: #090b10; background: var(--gold); }
+  .btn.sand { border-color: var(--sand); color: #0e0e12; background: var(--sand); }
+  .btn.cyan { border-color: var(--cyan); color: var(--cyan); }
+  .btn.disabled { opacity: 0.58; cursor: default; pointer-events: none; }
+  .btn:hover { opacity: 0.9; }
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 18px;
+  }
+  .games-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 18px;
+    margin-top: 22px;
+  }
+  .games-grid .card { margin-top: 0; display: flex; flex-direction: column; }
+  .games-grid .card .cta-row { margin-top: auto; padding-top: 12px; }
+  .fact-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  .fact-table th, .fact-table td {
+    padding: 8px 6px;
+    border-bottom: 1px solid #1e2434;
+    text-align: left;
+    vertical-align: top;
+  }
+  .fact-table th { width: 34%; color: var(--muted); font-weight: 600; }
+  .fact-table a { color: var(--gold); }
+  ul.clean { margin: 0; padding-left: 18px; font-size: 13px; color: #dce2ee; }
+  ul.clean li { margin-bottom: 8px; }
+  ul.clean strong { color: var(--sand); }
+  .art-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+  }
+  .art-card {
+    background: var(--panel-inner);
+    border: 1px solid var(--border);
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: space-between;
+  }
+  .art-card img {
+    width: 100%;
+    height: 118px;
+    object-fit: contain;
+    background: #05070b;
+    border: 1px solid #1f2636;
+  }
+  .art-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    font-size: 11.5px;
+    color: var(--muted);
+  }
+  .mini-dl {
+    color: var(--gold);
+    text-decoration: none;
+    border: 1px solid var(--gold);
+    padding: 2px 7px;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .mini-dl:hover { background: var(--gold); color: #050608; }
+  .gallery-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .gallery-head h2 { margin: 0; }
+  .shot-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 14px;
+  }
+  .shot-grid.landscape {
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  }
+  .shot-card {
+    margin: 0;
+    background: var(--panel-inner);
+    border: 1px solid var(--border);
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .shot-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 1px solid #1f2636;
+  }
+  .shot-card figcaption {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 11.5px;
+    color: #cdd5e6;
+    line-height: 1.4;
+  }
+  footer {
+    margin-top: 28px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  footer a { color: var(--gold); }
+  [data-lang-block="it"] { display: none; }
+  html[data-ui-lang="it"] [data-lang-block="en"] { display: none; }
+  html[data-ui-lang="it"] [data-lang-block="it"] { display: block; }
+  html[data-ui-lang="it"] span[data-lang-block="it"],
+  html[data-ui-lang="en"] span[data-lang-block="en"] { display: inline; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+  <div class="split-rule" aria-hidden="true"><span></span><span></span></div>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="crumb"><a href="/">playeruption</a> / <a href="/desertboarding/">desertboarding</a> / press</div>
+      <div class="nav-right">
+        <a class="nav-link" href="/desertboarding/privacy/">Privacy</a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-set-lang="en" class="active">EN</button>
+          <button type="button" data-set-lang="it">IT</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="card">
+        <div class="hero-head">
+          <img class="hero-icon" src="/desertboarding/assets/play-icon-512x512.png" alt="Desert Boarding icon" width="84" height="84" />
+          <div>
+            <span class="badge warn">COMING SOON · v1.0.0</span>
+            <h1>Desert Boarding · Press Kit</h1>
+            <div class="brand-sub">com.playeruption.desertboarding · Android</div>
+          </div>
+        </div>
+
+        <div data-lang-block="en">
+          <p class="pitch" id="pitchEn">Fling yourself across endlessly generated dunes with one-finger drag-to-aim physics, tuck mid-air to chain flips and combos, and chase one-shots across shifting desert palettes. Collect coins to unlock 84 cosmetics and 31 achievements, with fair optional ads or a one-time Desert Pass (€2.49).</p>
+        </div>
+        <div data-lang-block="it">
+          <p class="pitch" id="pitchIt">Lanciati tra dune procedurali infinite con fisica drag-to-aim a un dito, chiudi flip e combo in aria e centra one-shot attraverso palette desertiche sempre diverse. Accumula monete per sbloccare 84 cosmetici e 31 achievement, con annunci opzionali rispettosi o il Desert Pass unico (€2.49).</p>
+        </div>
+
+        <div class="cta-row">
+          <a class="btn sand" href="/desertboarding/press/desert-boarding-presskit.zip" download>
+            <span data-lang-block="en">Download Press Kit ZIP (2.04 MB)</span>
+            <span data-lang-block="it">Scarica Press Kit ZIP (2.04 MB)</span>
+          </a>
+          <a class="btn" href="/desertboarding/press/FACT_SHEET_EN_IT.txt" download>FACT_SHEET_EN_IT.txt</a>
+          <button class="btn cyan" type="button" id="copyPitchBtn">
+            <span data-lang-block="en">Copy Summary</span>
+            <span data-lang-block="it">Copia Riassunto</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="grid-2">
+        <div class="card">
+          <h2>Fact Sheet</h2>
+          <table class="fact-table">
+            <tr><th>Title</th><td>Desert Boarding (v1.0.0)</td></tr>
+            <tr><th>Developer</th><td>playeruption (Italy)</td></tr>
+            <tr><th>Package ID</th><td><code>com.playeruption.desertboarding</code></td></tr>
+            <tr><th>Genre</th><td>Endless Physics Sandboarding Arcade</td></tr>
+            <tr><th>Model</th><td>Free (soft AdMob ads) · Desert Pass €2.49 / $2.49</td></tr>
+            <tr><th>Orientation</th><td>Free rotation (Portrait &amp; Landscape)</td></tr>
+            <tr><th>Languages</th><td>12 (EN, IT, FR, DE, ES, PT-BR, RU, PL, ZH-CN, ZH-TW, JA, KO)</td></tr>
+            <tr><th>Content</th><td>84 cosmetics · 31 achievements · SEED 20261219</td></tr>
+            <tr><th>Privacy Policy</th><td><a href="/desertboarding/privacy/">/desertboarding/privacy/</a></td></tr>
+            <tr><th>Press Contact</th><td><a href="mailto:press@playeruption.games">press@playeruption.games</a></td></tr>
+          </table>
+        </div>
+
+        <div class="card">
+          <h2>
+            <span data-lang-block="en">Creator &amp; Press Rights</span>
+            <span data-lang-block="it">Permessi Stampa e Creator</span>
+          </h2>
+          <div data-lang-block="en">
+            <p>Journalists, curators, YouTubers, and streamers are explicitly permitted to capture, broadcast, review, and monetize footage, screenshots, and artwork from <strong>Desert Boarding</strong>.</p>
+          </div>
+          <div data-lang-block="it">
+            <p>Giornalisti, curatori, YouTuber e streamer sono esplicitamente autorizzati a registrare, trasmettere, recensire e monetizzare video, screenshot e artwork di <strong>Desert Boarding</strong>.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Logos &amp; Key Art</h2>
+        <div class="art-grid">
+          <div class="art-card">
+            <img src="/desertboarding/assets/play-icon-512x512.png" alt="Play Store icon 512x512" />
+            <div class="art-meta"><span>Icon 512×512</span><a class="mini-dl" href="/desertboarding/assets/play-icon-512x512.png" download>PNG</a></div>
+          </div>
+          <div class="art-card">
+            <img src="/desertboarding/assets/feature-graphic-1024x500.png" alt="Feature graphic 1024x500" />
+            <div class="art-meta"><span>Feature 1024×500</span><a class="mini-dl" href="/desertboarding/assets/feature-graphic-1024x500.png" download>PNG</a></div>
+          </div>
+          <div class="art-card">
+            <img src="/desertboarding/assets/playeruption-logo-400x400.png" alt="playeruption logo 400x400" />
+            <div class="art-meta"><span>Studio Logo 400×400</span><a class="mini-dl" href="/desertboarding/assets/playeruption-logo-400x400.png" download>PNG</a></div>
+          </div>
+          <div class="art-card">
+            <img src="/desertboarding/assets/playeruption-banner-1500x500.png" alt="playeruption banner 1500x500" />
+            <div class="art-meta"><span>Studio Banner 1500×500</span><a class="mini-dl" href="/desertboarding/assets/playeruption-banner-1500x500.png" download>PNG</a></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="gallery-head">
+          <h2>Screenshots</h2>
+          <div class="lang-switch" role="group" aria-label="Screenshot orientation">
+            <button type="button" data-shot-mode="portrait" class="active">Portrait 9:16</button>
+            <button type="button" data-shot-mode="landscape">Landscape 16:9</button>
+          </div>
+        </div>
+        <div class="shot-grid" id="shotsPortrait">
+      <figure class="shot-card">
+        <a href="/desertboarding/assets/screenshots/portrait/01-aim-and-fling.png" target="_blank" rel="noopener">
+          <img src="/desertboarding/assets/screenshots/portrait/01-aim-and-fling.png" alt="Simple drag-to-aim physics across procedurally generated endless dunes" loading="lazy" width="1296" height="2304" />
+        </a>
+        <figcaption>
+          <span>01. <span data-lang-block="en">Simple drag-to-aim physics across procedurally generated endless dunes</span><span data-lang-block="it">Fisica drag-to-aim intuitiva tra dune procedurali infinite</span></span>
+          <a class="mini-dl" href="/desertboarding/assets/screenshots/portrait/01-aim-and-fling.png" download>PNG</a>
+        </figcaption>
+      </figure>
+      <figure class="shot-card">
+        <a href="/desertboarding/assets/screenshots/portrait/02-midair-backflip-combo.png" target="_blank" rel="noopener">
+          <img src="/desertboarding/assets/screenshots/portrait/02-midair-backflip-combo.png" alt="Chain backflips, frontflips, and big air for multiplier combos" loading="lazy" width="1296" height="2304" />
+        </a>
+        <figcaption>
+          <span>02. <span data-lang-block="en">Chain backflips, frontflips, and big air for multiplier combos</span><span data-lang-block="it">Concatena backflip, frontflip e big air per moltiplicare i punti</span></span>
+          <a class="mini-dl" href="/desertboarding/assets/screenshots/portrait/02-midair-backflip-combo.png" download>PNG</a>
+        </figcaption>
+      </figure>
+      <figure class="shot-card">
+        <a href="/desertboarding/assets/screenshots/portrait/03-oneshot-milestone.png" target="_blank" rel="noopener">
+          <img src="/desertboarding/assets/screenshots/portrait/03-oneshot-milestone.png" alt="Nail one-shots and hit milestone holes for bonus coin bursts" loading="lazy" width="1296" height="2304" />
+        </a>
+        <figcaption>
+          <span>03. <span data-lang-block="en">Nail one-shots and hit milestone holes for bonus coin bursts</span><span data-lang-block="it">Centra one-shot e buche milestone per piogge di monete bonus</span></span>
+          <a class="mini-dl" href="/desertboarding/assets/screenshots/portrait/03-oneshot-milestone.png" download>PNG</a>
+        </figcaption>
+      </figure>
+      <figure class="shot-card">
+        <a href="/desertboarding/assets/screenshots/portrait/04-shop-84-cosmetics.png" target="_blank" rel="noopener">
+          <img src="/desertboarding/assets/screenshots/portrait/04-shop-84-cosmetics.png" alt="84 cosmetics across boards, jackets, hats, eyewear, and trails" loading="lazy" width="1296" height="2304" />
+        </a>
+        <figcaption>
+          <span>04. <span data-lang-block="en">84 cosmetics across boards, jackets, hats, eyewear, and trails</span><span data-lang-block="it">84 cosmetici tra tavole, giacche, cappelli, occhiali e scie</span></span>
+          <a class="mini-dl" href="/desertboarding/assets/screenshots/portrait/04-shop-84-cosmetics.png" download>PNG</a>
+        </figcaption>
+      </figure>
+      <figure class="shot-card">
+        <a href="/desertboarding/assets/screenshots/portrait/05-31-achievements.png" target="_blank" rel="noopener">
+          <img src="/desertboarding/assets/screenshots/portrait/05-31-achievements.png" alt="31 achievements with exclusive unlockable gear and coin rewards" loading="lazy" width="1296" height="2304" />
+        </a>
+        <figcaption>
+          <span>05. <span data-lang-block="en">31 achievements with exclusive unlockable gear and coin rewards</span><span data-lang-block="it">31 achievement con premi in monete ed equipaggiamenti esclusivi</span></span>
+          <a class="mini-dl" href="/desertboarding/assets/screenshots/portrait/05-31-achievements.png" download>PNG</a>
+        </figcaption>
+      </figure>
+      <figure class="shot-card">
+        <a href="/desertboarding/assets/screenshots/portrait/06-golden-dune-prestige.png" target="_blank" rel="noopener">
+          <img src="/desertboarding/assets/screenshots/portrait/06-golden-dune-prestige.png" alt="Animated Golden Dune board and prestige gear with Desert Pass" loading="lazy" width="1296" height="2304" />
+        </a>
+        <figcaption>
+          <span>06. <span data-lang-block="en">Animated Golden Dune board and prestige gear with Desert Pass</span><span data-lang-block="it">Tavola animata Golden Dune e gear prestige con il Desert Pass</span></span>
+          <a class="mini-dl" href="/desertboarding/assets/screenshots/portrait/06-golden-dune-prestige.png" download>PNG</a>
+        </figcaption>
+      </figure></div>
+        <div class="shot-grid landscape" id="shotsLandscape" hidden>
+      <figure class="shot-card">
+        <a href="/desertboarding/assets/screenshots/landscape/01-aim-and-fling.png" target="_blank" rel="noopener">
+          <img src="/desertboarding/assets/screenshots/landscape/01-aim-and-fling.png" alt="Simple drag-to-aim physics across procedurally generated endless dunes" loading="lazy" width="1920" height="1080" />
+        </a>
+        <figcaption>
+          <span>01. <span data-lang-block="en">Simple drag-to-aim physics across procedurally generated endless dunes</span><span data-lang-block="it">Fisica drag-to-aim intuitiva tra dune procedurali infinite</span></span>
+          <a class="mini-dl" href="/desertboarding/assets/screenshots/landscape/01-aim-and-fling.png" download>PNG</a>
+        </figcaption>
+      </figure>
+      <figure class="shot-card">
+        <a href="/desertboarding/assets/screenshots/landscape/02-midair-backflip-combo.png" target="_blank" rel="noopener">
+          <img src="/desertboarding/assets/screenshots/landscape/02-midair-backflip-combo.png" alt="Chain backflips, frontflips, and big air for multiplier combos" loading="lazy" width="1920" height="1080" />
+        </a>
+        <figcaption>
+          <span>02. <span data-lang-block="en">Chain backflips, frontflips, and big air for multiplier combos</span><span data-lang-block="it">Concatena backflip, frontflip e big air per moltiplicare i punti</span></span>
+          <a class="mini-dl" href="/desertboarding/assets/screenshots/landscape/02-midair-backflip-combo.png" download>PNG</a>
+        </figcaption>
+      </figure>
+      <figure class="shot-card">
+        <a href="/desertboarding/assets/screenshots/landscape/03-oneshot-milestone.png" target="_blank" rel="noopener">
+          <img src="/desertboarding/assets/screenshots/landscape/03-oneshot-milestone.png" alt="Nail one-shots and hit milestone holes for bonus coin bursts" loading="lazy" width="1920" height="1080" />
+        </a>
+        <figcaption>
+          <span>03. <span data-lang-block="en">Nail one-shots and hit milestone holes for bonus coin bursts</span><span data-lang-block="it">Centra one-shot e buche milestone per piogge di monete bonus</span></span>
+          <a class="mini-dl" href="/desertboarding/assets/screenshots/landscape/03-oneshot-milestone.png" download>PNG</a>
+        </figcaption>
+      </figure>
+      <figure class="shot-card">
+        <a href="/desertboarding/assets/screenshots/landscape/04-shop-84-cosmetics.png" target="_blank" rel="noopener">
+          <img src="/desertboarding/assets/screenshots/landscape/04-shop-84-cosmetics.png" alt="84 cosmetics across boards, jackets, hats, eyewear, and trails" loading="lazy" width="1920" height="1080" />
+        </a>
+        <figcaption>
+          <span>04. <span data-lang-block="en">84 cosmetics across boards, jackets, hats, eyewear, and trails</span><span data-lang-block="it">84 cosmetici tra tavole, giacche, cappelli, occhiali e scie</span></span>
+          <a class="mini-dl" href="/desertboarding/assets/screenshots/landscape/04-shop-84-cosmetics.png" download>PNG</a>
+        </figcaption>
+      </figure>
+      <figure class="shot-card">
+        <a href="/desertboarding/assets/screenshots/landscape/05-31-achievements.png" target="_blank" rel="noopener">
+          <img src="/desertboarding/assets/screenshots/landscape/05-31-achievements.png" alt="31 achievements with exclusive unlockable gear and coin rewards" loading="lazy" width="1920" height="1080" />
+        </a>
+        <figcaption>
+          <span>05. <span data-lang-block="en">31 achievements with exclusive unlockable gear and coin rewards</span><span data-lang-block="it">31 achievement con premi in monete ed equipaggiamenti esclusivi</span></span>
+          <a class="mini-dl" href="/desertboarding/assets/screenshots/landscape/05-31-achievements.png" download>PNG</a>
+        </figcaption>
+      </figure>
+      <figure class="shot-card">
+        <a href="/desertboarding/assets/screenshots/landscape/06-golden-dune-prestige.png" target="_blank" rel="noopener">
+          <img src="/desertboarding/assets/screenshots/landscape/06-golden-dune-prestige.png" alt="Animated Golden Dune board and prestige gear with Desert Pass" loading="lazy" width="1920" height="1080" />
+        </a>
+        <figcaption>
+          <span>06. <span data-lang-block="en">Animated Golden Dune board and prestige gear with Desert Pass</span><span data-lang-block="it">Tavola animata Golden Dune e gear prestige con il Desert Pass</span></span>
+          <a class="mini-dl" href="/desertboarding/assets/screenshots/landscape/06-golden-dune-prestige.png" download>PNG</a>
+        </figcaption>
+      </figure></div>
+      </section>
+    </main>
+
+    <footer>
+      <div><a href="/desertboarding/">← Desert Boarding</a> · <a href="/">playeruption.games</a></div>
+      <div><a href="mailto:press@playeruption.games">press@playeruption.games</a> · <a href="/desertboarding/privacy/">Privacy Policy</a></div>
+    </footer>
+  </div>
+  
+  <script>
+    (function () {
+      var html = document.documentElement;
+      var btns = document.querySelectorAll('[data-set-lang]');
+      function applyLang(lang) {
+        var next = lang === 'it' ? 'it' : 'en';
+        html.setAttribute('data-ui-lang', next);
+        html.setAttribute('lang', next);
+        btns.forEach(function (b) {
+          b.classList.toggle('active', b.getAttribute('data-set-lang') === next);
+        });
+      }
+      var paramLang = new URLSearchParams(window.location.search).get('lang');
+      applyLang(paramLang === 'it' ? 'it' : 'en');
+      btns.forEach(function (b) {
+        b.addEventListener('click', function () {
+          applyLang(b.getAttribute('data-set-lang'));
+        });
+      });
+    })();
+  </script>
+
+  <script>
+    (function () {
+      var modeBtns = document.querySelectorAll('[data-shot-mode]');
+      var pGrid = document.getElementById('shotsPortrait');
+      var lGrid = document.getElementById('shotsLandscape');
+      modeBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var m = btn.getAttribute('data-shot-mode');
+          modeBtns.forEach(function (b) { b.classList.toggle('active', b === btn); });
+          pGrid.hidden = m !== 'portrait';
+          lGrid.hidden = m !== 'landscape';
+        });
+      });
+
+      var copyBtn = document.getElementById('copyPitchBtn');
+      if (copyBtn) {
+        copyBtn.addEventListener('click', function () {
+          var isIt = document.documentElement.getAttribute('data-ui-lang') === 'it';
+          var el = document.getElementById(isIt ? 'pitchIt' : 'pitchEn');
+          var txt = el ? el.textContent.trim() : '';
+          if (navigator.clipboard && txt) {
+            navigator.clipboard.writeText(txt).then(function () {
+              var old = copyBtn.innerHTML;
+              copyBtn.textContent = isIt ? 'Copiato!' : 'Copied!';
+              setTimeout(function () { copyBtn.innerHTML = old; }, 1600);
+            });
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

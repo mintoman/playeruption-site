@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en" data-ui-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0a0c12" />
+  <title>Desert Boarding · Privacy Policy | playeruption</title>
+  <meta name="description" content="Privacy Policy for Desert Boarding (com.playeruption.desertboarding): local saves, Google AdMob, GDPR UMP consent, and Google Play Billing." />
+  <link rel="canonical" href="https://playeruption.games/desertboarding/privacy/" />
+  <link rel="icon" type="image/png" href="/desertboarding/assets/play-icon-512x512.png" />
+  <style>
+  :root {
+    --bg: #0a0c12;
+    --panel: #10141f;
+    --panel-inner: #0b0e15;
+    --border: #2a3246;
+    --cyan: #00c8ff;
+    --crimson: #ff283c;
+    --gold: #ffcb3d;
+    --sand: #f2c98f;
+    --mint: #47e88a;
+    --text: #e8ecf4;
+    --muted: #98a3ba;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(circle at 50% 0%, #151b2b 0%, var(--bg) 58%);
+    color: var(--text);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    line-height: 1.6;
+  }
+  .split-rule {
+    height: 4px;
+    display: flex;
+  }
+  .split-rule span { flex: 1; }
+  .split-rule span:first-child { background: var(--cyan); }
+  .split-rule span:last-child { background: var(--crimson); }
+  .wrap {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 24px 16px 60px;
+  }
+  header.topbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--border);
+  }
+  .brand-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: inherit;
+  }
+  .brand-row img {
+    width: 48px;
+    height: 48px;
+    border: 1px solid var(--border);
+    display: block;
+  }
+  .brand-name {
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    color: #fff;
+  }
+  .brand-sub { font-size: 12px; color: var(--muted); }
+  .crumb {
+    font-size: 12.5px;
+    color: var(--cyan);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .crumb a { color: var(--cyan); text-decoration: none; }
+  .crumb a:hover { text-decoration: underline; }
+  .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .nav-link {
+    color: var(--cyan);
+    text-decoration: none;
+    font-size: 12.5px;
+    padding: 6px 10px;
+    border: 1px solid var(--border);
+    background: var(--panel-inner);
+  }
+  .nav-link:hover { border-color: var(--cyan); }
+  .lang-switch {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    background: var(--panel-inner);
+  }
+  .lang-switch button {
+    background: transparent;
+    color: var(--muted);
+    border: 0;
+    padding: 6px 11px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .lang-switch button.active {
+    background: #1d273b;
+    color: var(--gold);
+  }
+  .card {
+    margin-top: 22px;
+    background: var(--panel);
+    border: 2px solid var(--border);
+    padding: 22px;
+  }
+  .eyebrow {
+    font-size: 11.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--cyan);
+    margin-bottom: 6px;
+  }
+  .eyebrow.sand { color: var(--sand); }
+  h1 {
+    margin: 0 0 8px;
+    font-size: clamp(23px, 4vw, 31px);
+    color: var(--gold);
+    line-height: 1.2;
+  }
+  h2 {
+    margin: 0 0 12px;
+    font-size: 14.5px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--cyan);
+  }
+  h3 {
+    margin: 18px 0 8px;
+    font-size: 14px;
+    color: var(--gold);
+  }
+  .hero-img {
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--border);
+    display: block;
+    margin: 14px 0;
+  }
+  .hero-head {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .hero-icon {
+    width: 84px;
+    height: 84px;
+    border: 2px solid var(--border);
+    border-radius: 14px;
+    flex: none;
+  }
+  .badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 12px 0 16px;
+  }
+  .badge {
+    font-size: 11.5px;
+    padding: 3px 9px;
+    border: 1px solid var(--border);
+    background: var(--panel-inner);
+    color: var(--text);
+  }
+  .badge.ok { border-color: var(--mint); color: var(--mint); }
+  .badge.warn { border-color: var(--sand); color: var(--sand); }
+  p { margin: 0 0 12px; color: #d6deed; font-size: 13.5px; }
+  .pitch {
+    margin: 16px 0;
+    padding: 13px 16px;
+    background: var(--panel-inner);
+    border-left: 3px solid var(--sand);
+    font-size: 13.5px;
+    color: #f0f4fc;
+  }
+  .cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 16px;
+  }
+  .btn {
+    display: inline-block;
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 10px 15px;
+    border: 2px solid var(--border);
+    background: var(--panel-inner);
+    color: var(--text);
+    cursor: pointer;
+  }
+  .btn.primary { border-color: var(--gold); color: #090b10; background: var(--gold); }
+  .btn.sand { border-color: var(--sand); color: #0e0e12; background: var(--sand); }
+  .btn.cyan { border-color: var(--cyan); color: var(--cyan); }
+  .btn.disabled { opacity: 0.58; cursor: default; pointer-events: none; }
+  .btn:hover { opacity: 0.9; }
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 18px;
+  }
+  .games-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 18px;
+    margin-top: 22px;
+  }
+  .games-grid .card { margin-top: 0; display: flex; flex-direction: column; }
+  .games-grid .card .cta-row { margin-top: auto; padding-top: 12px; }
+  .fact-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  .fact-table th, .fact-table td {
+    padding: 8px 6px;
+    border-bottom: 1px solid #1e2434;
+    text-align: left;
+    vertical-align: top;
+  }
+  .fact-table th { width: 34%; color: var(--muted); font-weight: 600; }
+  .fact-table a { color: var(--gold); }
+  ul.clean { margin: 0; padding-left: 18px; font-size: 13px; color: #dce2ee; }
+  ul.clean li { margin-bottom: 8px; }
+  ul.clean strong { color: var(--sand); }
+  .art-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+  }
+  .art-card {
+    background: var(--panel-inner);
+    border: 1px solid var(--border);
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: space-between;
+  }
+  .art-card img {
+    width: 100%;
+    height: 118px;
+    object-fit: contain;
+    background: #05070b;
+    border: 1px solid #1f2636;
+  }
+  .art-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    font-size: 11.5px;
+    color: var(--muted);
+  }
+  .mini-dl {
+    color: var(--gold);
+    text-decoration: none;
+    border: 1px solid var(--gold);
+    padding: 2px 7px;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .mini-dl:hover { background: var(--gold); color: #050608; }
+  .gallery-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .gallery-head h2 { margin: 0; }
+  .shot-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 14px;
+  }
+  .shot-grid.landscape {
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  }
+  .shot-card {
+    margin: 0;
+    background: var(--panel-inner);
+    border: 1px solid var(--border);
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .shot-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 1px solid #1f2636;
+  }
+  .shot-card figcaption {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 11.5px;
+    color: #cdd5e6;
+    line-height: 1.4;
+  }
+  footer {
+    margin-top: 28px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  footer a { color: var(--gold); }
+  [data-lang-block="it"] { display: none; }
+  html[data-ui-lang="it"] [data-lang-block="en"] { display: none; }
+  html[data-ui-lang="it"] [data-lang-block="it"] { display: block; }
+  html[data-ui-lang="it"] span[data-lang-block="it"],
+  html[data-ui-lang="en"] span[data-lang-block="en"] { display: inline; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+  <div class="split-rule" aria-hidden="true"><span></span><span></span></div>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="crumb"><a href="/">playeruption</a> / <a href="/desertboarding/">desertboarding</a> / privacy</div>
+      <div class="nav-right">
+        <a class="nav-link" href="/desertboarding/press/">Press Kit</a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-set-lang="en" class="active">EN</button>
+          <button type="button" data-set-lang="it">IT</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="card">
+      <h1>Desert Boarding — Privacy Policy</h1>
+      <p class="brand-sub">Package ID: <code>com.playeruption.desertboarding</code> · Effective: December 21, 2026</p>
+
+      <div data-lang-block="en">
+        <h3>1. Overview</h3>
+        <p><strong>Desert Boarding</strong> is developed by <strong>playeruption</strong> (Italy). It requires no account registration and does not operate proprietary game servers.</p>
+        <h3>2. Local Save Data</h3>
+        <p>All gameplay progress (hole, strokes, points, coins, unlocked cosmetics, achievements, sound preferences, and local monetization state) is stored locally on your device via <code>localStorage</code>.</p>
+        <h3>3. Advertising (Google AdMob)</h3>
+        <p>The free version uses the <strong>Google Mobile Ads SDK (AdMob)</strong> for occasional skippable interstitial ads and optional rewarded video ads. To deliver, cap, measure, and protect ads against fraud, Google AdMob may collect:</p>
+        <ul class="clean">
+          <li>Device or other IDs (including Google Advertising ID / <code>AD_ID</code>)</li>
+          <li>Approximate location derived from IP address</li>
+          <li>App interactions (ad impressions, clicks, video completions)</li>
+          <li>Crash logs and SDK diagnostics</li>
+        </ul>
+        <p style="margin-top:10px">Data is encrypted in transit (HTTPS/TLS). See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener" style="color:var(--gold)">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener" style="color:var(--gold)">Google Ads Overview</a>.</p>
+        <h3>4. GDPR / EEA / UK Consent (Google UMP)</h3>
+        <p>Where required, Desert Boarding requests consent via <strong>Google User Messaging Platform (UMP)</strong>. You may update or revoke your advertising privacy choices anytime from the <strong>Privacy</strong> button inside <strong>Options (⚙)</strong> or the in-game Shop.</p>
+        <h3>5. In-App Purchases (Google Play Billing)</h3>
+        <p>The optional one-time <strong>Desert Pass</strong> (<code>desert_pass</code>) is handled exclusively by Google Play Billing. We do not receive or store payment card information.</p>
+        <h3>6. Children &amp; Data Deletion</h3>
+        <p>This app is for a general audience and not directed specifically at children under 13. Because we maintain no user accounts or servers, delete local data via Android app storage settings or uninstalling, reset your Advertising ID in Android Settings → Google → Ads, and revoke ad consent inside <strong>Options (⚙)</strong> or the Shop.</p>
+        <h3>7. Contact</h3>
+        <p>Questions: <a href="mailto:press@playeruption.games" style="color:var(--gold)">press@playeruption.games</a> · <a href="mailto:mitomane@gmail.com" style="color:var(--gold)">mitomane@gmail.com</a></p>
+      </div>
+
+      <div data-lang-block="it">
+        <h3>1. Panoramica</h3>
+        <p><strong>Desert Boarding</strong> è sviluppato da <strong>playeruption</strong> (Italia). Non richiede registrazione né utilizza server proprietari.</p>
+        <h3>2. Dati Locali di Gioco</h3>
+        <p>Tutti i progressi (buca, colpi, punti, monete, cosmetici, achievement, preferenze audio e stato acquisti) sono salvati localmente sul dispositivo tramite <code>localStorage</code>.</p>
+        <h3>3. Pubblicità (Google AdMob)</h3>
+        <p>La versione gratuita integra <strong>Google Mobile Ads SDK (AdMob)</strong> per annunci interstitial saltabili poco frequenti e video premiati opzionali. Per erogare, misurare gli annunci e prevenire frodi, AdMob può trattare:</p>
+        <ul class="clean">
+          <li>ID dispositivo o altri ID (incluso Google Advertising ID / <code>AD_ID</code>)</li>
+          <li>Posizione approssimativa derivata dall'indirizzo IP</li>
+          <li>Interazioni con l'app (impressioni, clic, completamento video)</li>
+          <li>Crash log e dati diagnostici dell'SDK</li>
+        </ul>
+        <p style="margin-top:10px">I dati sono cifrati in transito (HTTPS/TLS). Informative: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener" style="color:var(--gold)">Google Privacy Policy</a> e <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener" style="color:var(--gold)">Google Ads</a>.</p>
+        <h3>4. Consenso GDPR / SEE / UK (Google UMP)</h3>
+        <p>Ove previsto, Desert Boarding richiede il consenso tramite <strong>Google User Messaging Platform (UMP)</strong>. Puoi rivedere o revocare il consenso in qualsiasi momento dal pulsante <strong>Privacy</strong> in <strong>Opzioni (⚙)</strong> o nello Shop del gioco.</p>
+        <h3>5. Acquisti In-App (Google Play Billing)</h3>
+        <p>L'acquisto unico opzionale <strong>Desert Pass</strong> (<code>desert_pass</code>) è gestito interamente da Google Play Billing. Non riceviamo né conserviamo dati di pagamento.</p>
+        <h3>6. Minori e Cancellazione Dati</h3>
+        <p>L'app è destinata a un pubblico generico e non a minori di 13 anni. Senza account o server propri, puoi cancellare i dati locali dalle impostazioni Android o disinstallando l'app, reimpostare l'ID pubblicitario in Impostazioni → Google → Annunci e aggiornare il consenso in <strong>Opzioni (⚙)</strong> o nello Shop.</p>
+        <h3>7. Contatti</h3>
+        <p>Richieste: <a href="mailto:press@playeruption.games" style="color:var(--gold)">press@playeruption.games</a> · <a href="mailto:mitomane@gmail.com" style="color:var(--gold)">mitomane@gmail.com</a></p>
+      </div>
+    </main>
+
+    <footer>
+      <div><a href="/desertboarding/">← Desert Boarding</a> · <a href="/">playeruption.games</a></div>
+      <div><a href="/desertboarding/press/">Press Kit</a></div>
+    </footer>
+  </div>
+  
+  <script>
+    (function () {
+      var html = document.documentElement;
+      var btns = document.querySelectorAll('[data-set-lang]');
+      function applyLang(lang) {
+        var next = lang === 'it' ? 'it' : 'en';
+        html.setAttribute('data-ui-lang', next);
+        html.setAttribute('lang', next);
+        btns.forEach(function (b) {
+          b.classList.toggle('active', b.getAttribute('data-set-lang') === next);
+        });
+      }
+      var paramLang = new URLSearchParams(window.location.search).get('lang');
+      applyLang(paramLang === 'it' ? 'it' : 'en');
+      btns.forEach(function (b) {
+        b.addEventListener('click', function () {
+          applyLang(b.getAttribute('data-set-lang'));
+        });
+      });
+    })();
+  </script>
+
+</body>
+</html>
