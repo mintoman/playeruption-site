@@ -4,7 +4,7 @@ DESERT BOARDING - PRESS FACT SHEET (EN / IT)
 [ENGLISH]
 Title:          Desert Boarding (v1.0.0)
 Developer:      playeruption (Italy)
-Release:        Coming Soon (2026-12)
+Release:        Out Now (2026-12)
 App ID:         com.playeruption.desertboarding
 Genre:          Minimalist Endless Physics Sandboarding Arcade
 Price:          Free-to-play (soft ads) · Optional Desert Pass €2.49 / $2.49 one-time IAP
@@ -19,7 +19,7 @@ Links:
 - Landing Page: https://playeruption.games/desertboarding/
 - Press Kit:    https://playeruption.games/desertboarding/press/
 - Privacy:      https://playeruption.games/desertboarding/privacy/
-- Google Play:  Coming soon on Google Play (com.playeruption.desertboarding)
+- Google Play:  https://play.google.com/store/apps/details?id=com.playeruption.desertboarding
 - Studio Hub:   https://playeruption.games/
 - Contact:      press@playeruption.games
 
@@ -37,7 +37,7 @@ Creators, journalists, and curators may capture, stream, and monetize gameplay f
 [ITALIANO]
 Titolo:         Desert Boarding (v1.0.0)
 Sviluppatore:   playeruption (Italia)
-Uscita:         In arrivo (2026-12)
+Uscita:         Disponibile ora (2026-12)
 App ID:         com.playeruption.desertboarding
 Genere:         Arcade Minimalista di Sandboarding Fisico Infinito
 Prezzo:         Gratuito (pubblicita soft) · Desert Pass opzionale €2.49 / $2.49 (acquisto unico)
@@ -51,6 +51,6 @@ Link Rapidi:
 - Pagina Gioco: https://playeruption.games/desertboarding/
 - Press Kit:    https://playeruption.games/desertboarding/press/
 - Privacy:      https://playeruption.games/desertboarding/privacy/
-- Google Play:  Coming soon on Google Play (com.playeruption.desertboarding)
+- Google Play:  https://play.google.com/store/apps/details?id=com.playeruption.desertboarding
 - Studio Hub:   https://playeruption.games/
 - Contatto:     press@playeruption.games
