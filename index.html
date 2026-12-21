@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#0a0c12" />
   <title>playeruption · Indie Games</title>
-  <meta name="description" content="playeruption is an independent game micro-studio crafting compact, offline-first mobile games. Explore Wheels of Urizen and Desert Boarding." />
+  <meta name="description" content="playeruption is an independent game micro-studio crafting compact arcade and roguelike games. Explore Desert Boarding, Wheels of Urizen, and Orbit Blitz." />
   <link rel="canonical" href="https://playeruption.games/" />
   <link rel="icon" type="image/png" href="/assets/playeruption-logo-400x400.png" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="playeruption · Indie Games" />
-  <meta property="og:description" content="Compact, offline-first indie games from Italy: Wheels of Urizen and Desert Boarding." />
+  <meta property="og:description" content="Compact indie games from Italy: Desert Boarding, Wheels of Urizen, and Orbit Blitz." />
   <meta property="og:url" content="https://playeruption.games/" />
   <meta property="og:image" content="https://playeruption.games/assets/playeruption-banner-1500x500.png" />
   <style>
@@ -24,6 +24,7 @@
     --gold: #ffcb3d;
     --sand: #f2c98f;
     --mint: #47e88a;
+    --pink: #ff2d95;
     --text: #e8ecf4;
     --muted: #98a3ba;
   }
@@ -44,7 +45,7 @@
   .split-rule span:first-child { background: var(--cyan); }
   .split-rule span:last-child { background: var(--crimson); }
   .wrap {
-    max-width: 980px;
+    max-width: 1080px;
     margin: 0 auto;
     padding: 24px 16px 60px;
   }
@@ -133,6 +134,7 @@
     margin-bottom: 6px;
   }
   .eyebrow.sand { color: var(--sand); }
+  .eyebrow.pink { color: var(--pink); }
   h1 {
     margin: 0 0 8px;
     font-size: clamp(23px, 4vw, 31px);
@@ -186,6 +188,14 @@
   }
   .badge.ok { border-color: var(--mint); color: var(--mint); }
   .badge.warn { border-color: var(--sand); color: var(--sand); }
+  .badge.pink { border-color: var(--pink); color: var(--pink); }
+  .video-frame {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 1px solid var(--border);
+    background: #000;
+  }
   p { margin: 0 0 12px; color: #d6deed; font-size: 13.5px; }
   .pitch {
     margin: 16px 0;
@@ -195,6 +205,7 @@
     font-size: 13.5px;
     color: #f0f4fc;
   }
+  .pitch.pink { border-left-color: var(--pink); }
   .cta-row {
     display: flex;
     flex-wrap: wrap;
@@ -215,6 +226,7 @@
   }
   .btn.primary { border-color: var(--gold); color: #090b10; background: var(--gold); }
   .btn.sand { border-color: var(--sand); color: #0e0e12; background: var(--sand); }
+  .btn.pink { border-color: var(--pink); color: #fff; background: var(--pink); }
   .btn.cyan { border-color: var(--cyan); color: var(--cyan); }
   .btn.disabled { opacity: 0.58; cursor: default; pointer-events: none; }
   .btn:hover { opacity: 0.9; }
@@ -225,11 +237,12 @@
   }
   .games-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
     gap: 18px;
     margin-top: 22px;
   }
   .games-grid .card { margin-top: 0; display: flex; flex-direction: column; }
+  .games-grid .hero-img { aspect-ratio: 1024 / 500; object-fit: cover; }
   .games-grid .card .cta-row { margin-top: auto; padding-top: 12px; }
   .fact-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
   .fact-table th, .fact-table td {
@@ -359,7 +372,8 @@
       </a>
       <div class="nav-right">
         <a class="nav-link" href="/desertboarding/">Desert Boarding</a>
-        <a class="nav-link" href="/press/">Urizen Press Kit</a>
+        <a class="nav-link" href="/press/">Wheels of Urizen</a>
+        <a class="nav-link" href="/orbitblitz/">Orbit Blitz</a>
         <div class="lang-switch" role="group" aria-label="Language">
           <button type="button" data-set-lang="en" class="active">EN</button>
           <button type="button" data-set-lang="it">IT</button>
@@ -425,11 +439,44 @@
           <a class="btn" href="/privacy/">Privacy</a>
         </div>
       </section>
+
+      <section class="card">
+        <div class="eyebrow pink">
+          <span data-lang-block="en">Web Arcade · v1.0.0</span>
+          <span data-lang-block="it">Arcade Web · v1.0.0</span>
+        </div>
+        <h1>Orbit Blitz</h1>
+        <img class="hero-img" src="/orbitblitz/assets/orbit-blitz-social-card.jpg" alt="Orbit Blitz key art" width="1200" height="630" />
+        <div class="badges">
+          <span class="badge pink">Free · Web &amp; PWA</span>
+          <span class="badge ok">Zero Ads</span>
+          <span class="badge">One-Button</span>
+          <span class="badge">Global Leaderboards</span>
+        </div>
+        <div data-lang-block="en">
+          <p>One-button neon orbit arcade. Tap to push away from the core, clear 6 campaign levels, and climb global leaderboards across Easy, Normal, and Hard.</p>
+        </div>
+        <div data-lang-block="it">
+          <p>Arcade orbitale one-button. Tocca per allontanarti dal nucleo, completa 6 livelli campagna e scala le classifiche mondiali in Easy, Normal e Hard.</p>
+        </div>
+        <div class="cta-row">
+          <a class="btn pink" href="https://orbit-blitz.vercel.app" target="_blank" rel="noopener">
+            <span data-lang-block="en">Play Web</span>
+            <span data-lang-block="it">Gioca Ora</span>
+          </a>
+          <a class="btn" href="/orbitblitz/">
+            <span data-lang-block="en">Game Page</span>
+            <span data-lang-block="it">Scheda Gioco</span>
+          </a>
+          <a class="btn cyan" href="/orbitblitz/press/">Press Kit</a>
+          <a class="btn" href="/orbitblitz/privacy/">Privacy</a>
+        </div>
+      </section>
     </main>
 
     <footer>
-      <div>playeruption · <a href="mailto:press@playeruption.games">press@playeruption.games</a></div>
-      <div><a href="/desertboarding/privacy/">Desert Boarding Privacy</a> · <a href="/privacy/">Wheels of Urizen Privacy</a></div>
+      <div>playeruption · <a href="mailto:press@playeruption.games">press@playeruption.games</a> · <a href="https://x.com/playeruption" target="_blank" rel="noopener">@playeruption</a></div>
+      <div><a href="/desertboarding/privacy/">Desert Boarding Privacy</a> · <a href="/privacy/">Wheels of Urizen Privacy</a> · <a href="/orbitblitz/privacy/">Orbit Blitz Privacy</a></div>
     </footer>
   </div>
   

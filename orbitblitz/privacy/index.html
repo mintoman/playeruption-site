@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en" data-ui-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0a0c12" />
+  <title>Orbit Blitz · Privacy Policy | playeruption</title>
+  <meta name="description" content="Privacy Policy for Orbit Blitz: no accounts, no ads, no tracking cookies, local saves, optional leaderboard, and anonymous gameplay statistics." />
+  <link rel="canonical" href="https://playeruption.games/orbitblitz/privacy/" />
+  <link rel="icon" type="image/png" href="/orbitblitz/assets/orbit-blitz-icon-512.png" />
+  <style>
+  :root {
+    --bg: #0a0c12;
+    --panel: #10141f;
+    --panel-inner: #0b0e15;
+    --border: #2a3246;
+    --cyan: #00c8ff;
+    --crimson: #ff283c;
+    --gold: #ffcb3d;
+    --sand: #f2c98f;
+    --mint: #47e88a;
+    --pink: #ff2d95;
+    --text: #e8ecf4;
+    --muted: #98a3ba;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(circle at 50% 0%, #151b2b 0%, var(--bg) 58%);
+    color: var(--text);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    line-height: 1.6;
+  }
+  .split-rule {
+    height: 4px;
+    display: flex;
+  }
+  .split-rule span { flex: 1; }
+  .split-rule span:first-child { background: var(--cyan); }
+  .split-rule span:last-child { background: var(--crimson); }
+  .wrap {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 24px 16px 60px;
+  }
+  header.topbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--border);
+  }
+  .brand-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: inherit;
+  }
+  .brand-row img {
+    width: 48px;
+    height: 48px;
+    border: 1px solid var(--border);
+    display: block;
+  }
+  .brand-name {
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    color: #fff;
+  }
+  .brand-sub { font-size: 12px; color: var(--muted); }
+  .crumb {
+    font-size: 12.5px;
+    color: var(--cyan);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .crumb a { color: var(--cyan); text-decoration: none; }
+  .crumb a:hover { text-decoration: underline; }
+  .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .nav-link {
+    color: var(--cyan);
+    text-decoration: none;
+    font-size: 12.5px;
+    padding: 6px 10px;
+    border: 1px solid var(--border);
+    background: var(--panel-inner);
+  }
+  .nav-link:hover { border-color: var(--cyan); }
+  .lang-switch {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    background: var(--panel-inner);
+  }
+  .lang-switch button {
+    background: transparent;
+    color: var(--muted);
+    border: 0;
+    padding: 6px 11px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .lang-switch button.active {
+    background: #1d273b;
+    color: var(--gold);
+  }
+  .card {
+    margin-top: 22px;
+    background: var(--panel);
+    border: 2px solid var(--border);
+    padding: 22px;
+  }
+  .eyebrow {
+    font-size: 11.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--cyan);
+    margin-bottom: 6px;
+  }
+  .eyebrow.sand { color: var(--sand); }
+  .eyebrow.pink { color: var(--pink); }
+  h1 {
+    margin: 0 0 8px;
+    font-size: clamp(23px, 4vw, 31px);
+    color: var(--gold);
+    line-height: 1.2;
+  }
+  h2 {
+    margin: 0 0 12px;
+    font-size: 14.5px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--cyan);
+  }
+  h3 {
+    margin: 18px 0 8px;
+    font-size: 14px;
+    color: var(--gold);
+  }
+  .hero-img {
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--border);
+    display: block;
+    margin: 14px 0;
+  }
+  .hero-head {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .hero-icon {
+    width: 84px;
+    height: 84px;
+    border: 2px solid var(--border);
+    border-radius: 14px;
+    flex: none;
+  }
+  .badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 12px 0 16px;
+  }
+  .badge {
+    font-size: 11.5px;
+    padding: 3px 9px;
+    border: 1px solid var(--border);
+    background: var(--panel-inner);
+    color: var(--text);
+  }
+  .badge.ok { border-color: var(--mint); color: var(--mint); }
+  .badge.warn { border-color: var(--sand); color: var(--sand); }
+  .badge.pink { border-color: var(--pink); color: var(--pink); }
+  .video-frame {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 1px solid var(--border);
+    background: #000;
+  }
+  p { margin: 0 0 12px; color: #d6deed; font-size: 13.5px; }
+  .pitch {
+    margin: 16px 0;
+    padding: 13px 16px;
+    background: var(--panel-inner);
+    border-left: 3px solid var(--sand);
+    font-size: 13.5px;
+    color: #f0f4fc;
+  }
+  .pitch.pink { border-left-color: var(--pink); }
+  .cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 16px;
+  }
+  .btn {
+    display: inline-block;
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 10px 15px;
+    border: 2px solid var(--border);
+    background: var(--panel-inner);
+    color: var(--text);
+    cursor: pointer;
+  }
+  .btn.primary { border-color: var(--gold); color: #090b10; background: var(--gold); }
+  .btn.sand { border-color: var(--sand); color: #0e0e12; background: var(--sand); }
+  .btn.pink { border-color: var(--pink); color: #fff; background: var(--pink); }
+  .btn.cyan { border-color: var(--cyan); color: var(--cyan); }
+  .btn.disabled { opacity: 0.58; cursor: default; pointer-events: none; }
+  .btn:hover { opacity: 0.9; }
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 18px;
+  }
+  .games-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 18px;
+    margin-top: 22px;
+  }
+  .games-grid .card { margin-top: 0; display: flex; flex-direction: column; }
+  .games-grid .hero-img { aspect-ratio: 1024 / 500; object-fit: cover; }
+  .games-grid .card .cta-row { margin-top: auto; padding-top: 12px; }
+  .fact-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  .fact-table th, .fact-table td {
+    padding: 8px 6px;
+    border-bottom: 1px solid #1e2434;
+    text-align: left;
+    vertical-align: top;
+  }
+  .fact-table th { width: 34%; color: var(--muted); font-weight: 600; }
+  .fact-table a { color: var(--gold); }
+  ul.clean { margin: 0; padding-left: 18px; font-size: 13px; color: #dce2ee; }
+  ul.clean li { margin-bottom: 8px; }
+  ul.clean strong { color: var(--sand); }
+  .art-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+  }
+  .art-card {
+    background: var(--panel-inner);
+    border: 1px solid var(--border);
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: space-between;
+  }
+  .art-card img {
+    width: 100%;
+    height: 118px;
+    object-fit: contain;
+    background: #05070b;
+    border: 1px solid #1f2636;
+  }
+  .art-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    font-size: 11.5px;
+    color: var(--muted);
+  }
+  .mini-dl {
+    color: var(--gold);
+    text-decoration: none;
+    border: 1px solid var(--gold);
+    padding: 2px 7px;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .mini-dl:hover { background: var(--gold); color: #050608; }
+  .gallery-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .gallery-head h2 { margin: 0; }
+  .shot-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 14px;
+  }
+  .shot-grid.landscape {
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  }
+  .shot-card {
+    margin: 0;
+    background: var(--panel-inner);
+    border: 1px solid var(--border);
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .shot-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 1px solid #1f2636;
+  }
+  .shot-card figcaption {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 11.5px;
+    color: #cdd5e6;
+    line-height: 1.4;
+  }
+  footer {
+    margin-top: 28px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  footer a { color: var(--gold); }
+  [data-lang-block="it"] { display: none; }
+  html[data-ui-lang="it"] [data-lang-block="en"] { display: none; }
+  html[data-ui-lang="it"] [data-lang-block="it"] { display: block; }
+  html[data-ui-lang="it"] span[data-lang-block="it"],
+  html[data-ui-lang="en"] span[data-lang-block="en"] { display: inline; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+  <div class="split-rule" aria-hidden="true"><span></span><span></span></div>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="crumb"><a href="/">playeruption</a> / <a href="/orbitblitz/">orbitblitz</a> / privacy</div>
+      <div class="nav-right">
+        <a class="nav-link" href="/orbitblitz/press/">Press Kit</a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-set-lang="en" class="active">EN</button>
+          <button type="button" data-set-lang="it">IT</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="card">
+      <h1>Orbit Blitz · Privacy Policy</h1>
+      <p class="brand-sub">Hosted at <code>orbit-blitz.vercel.app</code> · Last updated: December 21, 2026</p>
+
+      <div data-lang-block="en">
+        <h3>1. In Short</h3>
+        <p><strong>Orbit Blitz</strong> is developed by <strong>playeruption</strong> (Italy). It uses no accounts, no ads, and no tracking cookies. Progress stays on your device, and the server only receives what the optional leaderboard and anonymous gameplay totals require.</p>
+        <h3>2. On Your Device</h3>
+        <p>Progress, skins, settings, records, and personal stats are stored in your browser's <code>localStorage</code>. Clearing site data in your browser deletes them permanently.</p>
+        <h3>3. Global Leaderboard (Optional)</h3>
+        <p>If you choose a display name in the <strong>Rank</strong> tab, the game sends that name, your best scores, and a random player code generated on your device. Your name and best scores appear publicly on the leaderboard. The random player code is not linked to your identity; it keeps one entry per player. If you do not set a name, nothing is sent to the leaderboard.</p>
+        <h3>4. Anonymous Gameplay Statistics</h3>
+        <p>At the end of each run, the game sends basic balancing counters: mode or level, duration, score, stars collected, and end cause. It also counts presses of the Share, Install, and Tip buttons. Values are aggregated into daily totals. The random player code is added only to a Redis HyperLogLog structure to estimate distinct players and cannot be read back.</p>
+        <h3>5. Website Analytics</h3>
+        <p>The hosted game page uses <a href="https://vercel.com/docs/analytics/privacy-policy" target="_blank" rel="noopener" style="color:var(--gold)">Vercel Web Analytics</a>, which counts page visits without cookies and without personally identifying visitors.</p>
+        <h3>6. Storage &amp; Retention</h3>
+        <p>The game runs on Vercel. Leaderboards and daily statistics are stored in an Upstash Redis database. Daily statistics are retained for about 13 months.</p>
+        <h3>7. Removing Your Name &amp; Contact</h3>
+        <p>To remove a name from the leaderboard or ask a privacy question, contact <a href="mailto:press@playeruption.games" style="color:var(--gold)">press@playeruption.games</a> or <a href="mailto:mitomane@gmail.com" style="color:var(--gold)">mitomane@gmail.com</a>.</p>
+      </div>
+
+      <div data-lang-block="it">
+        <h3>1. In Breve</h3>
+        <p><strong>Orbit Blitz</strong> è sviluppato da <strong>playeruption</strong> (Italia). Non usa account, pubblicità né cookie di tracciamento. I progressi restano sul tuo dispositivo; il server riceve solo i dati necessari alla classifica opzionale e a statistiche di bilanciamento anonime.</p>
+        <h3>2. Sul Tuo Dispositivo</h3>
+        <p>Progressi, skin, impostazioni, record e statistiche personali sono salvati nel <code>localStorage</code> del browser. Cancellando i dati del sito nel browser vengono rimossi definitivamente.</p>
+        <h3>3. Classifica Mondiale (Opzionale)</h3>
+        <p>Se imposti un nome nella scheda <strong>Rank</strong>, il gioco invia quel nome, i tuoi record e un codice giocatore casuale creato sul dispositivo. Nome e punteggi migliori diventano pubblici in classifica. Il codice non è legato alla tua identità e serve solo a mantenere una voce per giocatore. Se non imposti un nome, non viene inviato nulla alla classifica.</p>
+        <h3>4. Statistiche di Gioco Anonime</h3>
+        <p>A fine partita il gioco invia solo contatori per il bilanciamento: modalità o livello, durata, punteggio, stelle raccolte e causa della fine. Conta inoltre i clic su Condividi, Installa e Tip. I dati confluiscono in totali giornalieri. Il codice giocatore casuale viene inserito solo in un HyperLogLog Redis per stimare i giocatori unici e non è leggibile in chiaro.</p>
+        <h3>5. Analisi Visite</h3>
+        <p>La pagina del gioco usa <a href="https://vercel.com/docs/analytics/privacy-policy" target="_blank" rel="noopener" style="color:var(--gold)">Vercel Web Analytics</a>, che conta le visite senza cookie e senza identificare l'utente.</p>
+        <h3>6. Conservazione dei Dati</h3>
+        <p>Il gioco è ospitato su Vercel. Classifiche e statistiche giornaliere sono salvate su database Upstash Redis. I totali giornalieri restano conservati per circa 13 mesi.</p>
+        <h3>7. Rimozione Nome e Contatti</h3>
+        <p>Per rimuovere il tuo nome dalla classifica o per richieste sulla privacy, scrivi a <a href="mailto:press@playeruption.games" style="color:var(--gold)">press@playeruption.games</a> oppure <a href="mailto:mitomane@gmail.com" style="color:var(--gold)">mitomane@gmail.com</a>.</p>
+      </div>
+    </main>
+
+    <footer>
+      <div><a href="/orbitblitz/">← Orbit Blitz</a> · <a href="/">playeruption.games</a></div>
+      <div><a href="/orbitblitz/press/">Press Kit</a></div>
+    </footer>
+  </div>
+  
+  <script>
+    (function () {
+      var html = document.documentElement;
+      var btns = document.querySelectorAll('[data-set-lang]');
+      function applyLang(lang) {
+        var next = lang === 'it' ? 'it' : 'en';
+        html.setAttribute('data-ui-lang', next);
+        html.setAttribute('lang', next);
+        btns.forEach(function (b) {
+          b.classList.toggle('active', b.getAttribute('data-set-lang') === next);
+        });
+      }
+      var paramLang = new URLSearchParams(window.location.search).get('lang');
+      applyLang(paramLang === 'it' ? 'it' : 'en');
+      btns.forEach(function (b) {
+        b.addEventListener('click', function () {
+          applyLang(b.getAttribute('data-set-lang'));
+        });
+      });
+    })();
+  </script>
+
+</body>
+</html>

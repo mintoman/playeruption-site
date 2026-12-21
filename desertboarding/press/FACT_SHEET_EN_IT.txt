@@ -8,7 +8,7 @@ Release:        Out Now (2026-12)
 App ID:         com.playeruption.desertboarding
 Genre:          Minimalist Endless Physics Sandboarding Arcade
 Price:          Free-to-play (soft ads) · Optional Desert Pass €2.49 / $2.49 one-time IAP
-Platforms:      Android (Google Play) — Portrait & Landscape (free rotation)
+Platforms:      Android (Google Play) · Portrait & Landscape (free rotation)
 Offline:        100% playable offline with local device save persistence
 Languages:      12 (EN, IT, FR, DE, ES, PT-BR, RU, PL, ZH-CN, ZH-TW, JA, KO)
 
@@ -41,7 +41,7 @@ Uscita:         Disponibile ora (2026-12)
 App ID:         com.playeruption.desertboarding
 Genere:         Arcade Minimalista di Sandboarding Fisico Infinito
 Prezzo:         Gratuito (pubblicita soft) · Desert Pass opzionale €2.49 / $2.49 (acquisto unico)
-Piattaforme:    Android (Google Play) — Rotazione libera Portrait & Landscape
+Piattaforme:    Android (Google Play) · Rotazione libera Portrait & Landscape
 Offline:        100% giocabile offline con salvataggi locali sul dispositivo
 
 Pitch in 2 Righe:

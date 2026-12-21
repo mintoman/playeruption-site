@@ -1,0 +1,70 @@
+ORBIT BLITZ - PRESS FACT SHEET (EN / IT)
+==========================================
+
+[ENGLISH]
+Title:          Orbit Blitz (v1.0.0)
+Developer:      playeruption (Italy)
+Release:        Out Now (29 November 2026)
+Genre:          One-Button Arcade
+Price:          Free · no ads · no sign-up
+Platforms:      Web browser (desktop and mobile) · installable offline as PWA
+Controls:       One button: tap, click, or Space
+Language:       English
+
+Two-Line Pitch:
+Tap to push your probe away from the core, release to fall back, and slip through gaps.
+Play 6 campaign levels from Dawn to Singularity, then chase world leaderboard scores in Endless Easy, Normal, and Hard.
+
+Links:
+- Play Now:     https://orbit-blitz.vercel.app
+- Game Page:    https://playeruption.games/orbitblitz/
+- Press Kit:    https://playeruption.games/orbitblitz/press/
+- Privacy:      https://playeruption.games/orbitblitz/privacy/
+- Studio Hub:   https://playeruption.games/
+- On X:         https://x.com/playeruption (@playeruption)
+- Contact:      press@playeruption.games
+
+Key Features:
+- One-button controls tuned for phone, tablet, and desktop.
+- 6 hand-built campaign levels with three-star ratings, ending with gravity flips in Singularity.
+- Endless mode in Easy, Normal, and Hard (Hard unlocks after 60 seconds in Normal and removes the shield).
+- 4 global leaderboards: Easy, Normal, Hard, and Campaign Stars.
+- 16 upgrades and skins unlocked through play.
+- Score sharing with screenshot attachment on X via @playeruption.
+- Installable as a PWA for offline play, with no ads or accounts.
+
+Creator & Press Permission:
+Journalists, curators, and streamers may capture, publish, review, and monetize gameplay footage, screenshots, and artwork from Orbit Blitz.
+
+
+[ITALIANO]
+Titolo:         Orbit Blitz (v1.0.0)
+Sviluppatore:   playeruption (Italia)
+Uscita:         Disponibile ora (29 novembre 2026)
+Genere:         Arcade one-button
+Prezzo:         Gratuito · zero pubblicità · nessun account
+Piattaforme:    Browser web (desktop e mobile) · installabile offline come PWA
+Comandi:        Un solo tasto: tocco, clic o Barra spaziatrice
+Lingua:         Inglese
+
+Pitch in 2 Righe:
+Tocca per spingere la sonda lontano dal nucleo, rilascia per ricadere in orbita e passa attraverso i varchi.
+Affronta 6 livelli campagna da Dawn a Singularity, poi punta alle classifiche mondiali in Endless Easy, Normal e Hard.
+
+Link Rapidi:
+- Gioca Ora:    https://orbit-blitz.vercel.app
+- Pagina Gioco: https://playeruption.games/orbitblitz/
+- Press Kit:    https://playeruption.games/orbitblitz/press/
+- Privacy:      https://playeruption.games/orbitblitz/privacy/
+- Studio Hub:   https://playeruption.games/
+- Su X:         https://x.com/playeruption (@playeruption)
+- Contatto:     press@playeruption.games
+
+Caratteristiche Principali:
+- Comandi one-button identici su telefono, tablet e computer.
+- 6 livelli campagna con valutazione fino a 3 stelle, fino all'inversione di gravità in Singularity.
+- Modalità Endless in Easy, Normal e Hard (Hard si sblocca dopo 60 secondi in Normal e toglie lo scudo).
+- 4 classifiche mondiali: Easy, Normal, Hard e Stelle della campagna.
+- 16 upgrade e skin sbloccabili giocando.
+- Condivisione del punteggio con screenshot su X via @playeruption.
+- Installabile come PWA offline, senza annunci né registrazione.

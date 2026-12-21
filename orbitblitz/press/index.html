@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en" data-ui-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0a0c12" />
+  <title>Orbit Blitz · Press Kit | playeruption</title>
+  <meta name="description" content="Official press kit for Orbit Blitz: fact sheet, gameplay video, GIF, screenshots, logos, and ZIP download." />
+  <link rel="canonical" href="https://playeruption.games/orbitblitz/press/" />
+  <link rel="icon" type="image/png" href="/orbitblitz/assets/orbit-blitz-icon-512.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Orbit Blitz · Press Kit" />
+  <meta property="og:description" content="Fact sheet, video, desktop and mobile screenshots, logos, and downloadable press ZIP for Orbit Blitz." />
+  <meta property="og:url" content="https://playeruption.games/orbitblitz/press/" />
+  <meta property="og:image" content="https://playeruption.games/orbitblitz/assets/orbit-blitz-social-card.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <style>
+  :root {
+    --bg: #0a0c12;
+    --panel: #10141f;
+    --panel-inner: #0b0e15;
+    --border: #2a3246;
+    --cyan: #00c8ff;
+    --crimson: #ff283c;
+    --gold: #ffcb3d;
+    --sand: #f2c98f;
+    --mint: #47e88a;
+    --pink: #ff2d95;
+    --text: #e8ecf4;
+    --muted: #98a3ba;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(circle at 50% 0%, #151b2b 0%, var(--bg) 58%);
+    color: var(--text);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    line-height: 1.6;
+  }
+  .split-rule {
+    height: 4px;
+    display: flex;
+  }
+  .split-rule span { flex: 1; }
+  .split-rule span:first-child { background: var(--cyan); }
+  .split-rule span:last-child { background: var(--crimson); }
+  .wrap {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 24px 16px 60px;
+  }
+  header.topbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--border);
+  }
+  .brand-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: inherit;
+  }
+  .brand-row img {
+    width: 48px;
+    height: 48px;
+    border: 1px solid var(--border);
+    display: block;
+  }
+  .brand-name {
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    color: #fff;
+  }
+  .brand-sub { font-size: 12px; color: var(--muted); }
+  .crumb {
+    font-size: 12.5px;
+    color: var(--cyan);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .crumb a { color: var(--cyan); text-decoration: none; }
+  .crumb a:hover { text-decoration: underline; }
+  .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .nav-link {
+    color: var(--cyan);
+    text-decoration: none;
+    font-size: 12.5px;
+    padding: 6px 10px;
+    border: 1px solid var(--border);
+    background: var(--panel-inner);
+  }
+  .nav-link:hover { border-color: var(--cyan); }
+  .lang-switch {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    background: var(--panel-inner);
+  }
+  .lang-switch button {
+    background: transparent;
+    color: var(--muted);
+    border: 0;
+    padding: 6px 11px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .lang-switch button.active {
+    background: #1d273b;
+    color: var(--gold);
+  }
+  .card {
+    margin-top: 22px;
+    background: var(--panel);
+    border: 2px solid var(--border);
+    padding: 22px;
+  }
+  .eyebrow {
+    font-size: 11.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--cyan);
+    margin-bottom: 6px;
+  }
+  .eyebrow.sand { color: var(--sand); }
+  .eyebrow.pink { color: var(--pink); }
+  h1 {
+    margin: 0 0 8px;
+    font-size: clamp(23px, 4vw, 31px);
+    color: var(--gold);
+    line-height: 1.2;
+  }
+  h2 {
+    margin: 0 0 12px;
+    font-size: 14.5px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--cyan);
+  }
+  h3 {
+    margin: 18px 0 8px;
+    font-size: 14px;
+    color: var(--gold);
+  }
+  .hero-img {
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--border);
+    display: block;
+    margin: 14px 0;
+  }
+  .hero-head {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .hero-icon {
+    width: 84px;
+    height: 84px;
+    border: 2px solid var(--border);
+    border-radius: 14px;
+    flex: none;
+  }
+  .badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 12px 0 16px;
+  }
+  .badge {
+    font-size: 11.5px;
+    padding: 3px 9px;
+    border: 1px solid var(--border);
+    background: var(--panel-inner);
+    color: var(--text);
+  }
+  .badge.ok { border-color: var(--mint); color: var(--mint); }
+  .badge.warn { border-color: var(--sand); color: var(--sand); }
+  .badge.pink { border-color: var(--pink); color: var(--pink); }
+  .video-frame {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 1px solid var(--border);
+    background: #000;
+  }
+  p { margin: 0 0 12px; color: #d6deed; font-size: 13.5px; }
+  .pitch {
+    margin: 16px 0;
+    padding: 13px 16px;
+    background: var(--panel-inner);
+    border-left: 3px solid var(--sand);
+    font-size: 13.5px;
+    color: #f0f4fc;
+  }
+  .pitch.pink { border-left-color: var(--pink); }
+  .cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 16px;
+  }
+  .btn {
+    display: inline-block;
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 10px 15px;
+    border: 2px solid var(--border);
+    background: var(--panel-inner);
+    color: var(--text);
+    cursor: pointer;
+  }
+  .btn.primary { border-color: var(--gold); color: #090b10; background: var(--gold); }
+  .btn.sand { border-color: var(--sand); color: #0e0e12; background: var(--sand); }
+  .btn.pink { border-color: var(--pink); color: #fff; background: var(--pink); }
+  .btn.cyan { border-color: var(--cyan); color: var(--cyan); }
+  .btn.disabled { opacity: 0.58; cursor: default; pointer-events: none; }
+  .btn:hover { opacity: 0.9; }
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 18px;
+  }
+  .games-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 18px;
+    margin-top: 22px;
+  }
+  .games-grid .card { margin-top: 0; display: flex; flex-direction: column; }
+  .games-grid .hero-img { aspect-ratio: 1024 / 500; object-fit: cover; }
+  .games-grid .card .cta-row { margin-top: auto; padding-top: 12px; }
+  .fact-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  .fact-table th, .fact-table td {
+    padding: 8px 6px;
+    border-bottom: 1px solid #1e2434;
+    text-align: left;
+    vertical-align: top;
+  }
+  .fact-table th { width: 34%; color: var(--muted); font-weight: 600; }
+  .fact-table a { color: var(--gold); }
+  ul.clean { margin: 0; padding-left: 18px; font-size: 13px; color: #dce2ee; }
+  ul.clean li { margin-bottom: 8px; }
+  ul.clean strong { color: var(--sand); }
+  .art-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+  }
+  .art-card {
+    background: var(--panel-inner);
+    border: 1px solid var(--border);
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: space-between;
+  }
+  .art-card img {
+    width: 100%;
+    height: 118px;
+    object-fit: contain;
+    background: #05070b;
+    border: 1px solid #1f2636;
+  }
+  .art-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    font-size: 11.5px;
+    color: var(--muted);
+  }
+  .mini-dl {
+    color: var(--gold);
+    text-decoration: none;
+    border: 1px solid var(--gold);
+    padding: 2px 7px;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .mini-dl:hover { background: var(--gold); color: #050608; }
+  .gallery-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .gallery-head h2 { margin: 0; }
+  .shot-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 14px;
+  }
+  .shot-grid.landscape {
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  }
+  .shot-card {
+    margin: 0;
+    background: var(--panel-inner);
+    border: 1px solid var(--border);
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .shot-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 1px solid #1f2636;
+  }
+  .shot-card figcaption {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 11.5px;
+    color: #cdd5e6;
+    line-height: 1.4;
+  }
+  footer {
+    margin-top: 28px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  footer a { color: var(--gold); }
+  [data-lang-block="it"] { display: none; }
+  html[data-ui-lang="it"] [data-lang-block="en"] { display: none; }
+  html[data-ui-lang="it"] [data-lang-block="it"] { display: block; }
+  html[data-ui-lang="it"] span[data-lang-block="it"],
+  html[data-ui-lang="en"] span[data-lang-block="en"] { display: inline; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+  <div class="split-rule" aria-hidden="true"><span></span><span></span></div>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="crumb"><a href="/">playeruption</a> / <a href="/orbitblitz/">orbitblitz</a> / press</div>
+      <div class="nav-right">
+        <a class="nav-link" href="/orbitblitz/privacy/">Privacy</a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-set-lang="en" class="active">EN</button>
+          <button type="button" data-set-lang="it">IT</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="card">
+        <div class="hero-head">
+          <img class="hero-icon" src="/orbitblitz/assets/orbit-blitz-icon-512.png" alt="Orbit Blitz icon" width="84" height="84" />
+          <div>
+            <span class="badge pink">OUT NOW · v1.0.0</span>
+            <h1>Orbit Blitz · Press Kit</h1>
+            <div class="brand-sub">Web &amp; PWA · One-Button Arcade</div>
+          </div>
+        </div>
+
+        <div data-lang-block="en">
+          <p class="pitch pink" id="pitchEn">Orbit Blitz is a free one-button neon orbit arcade game. Tap to push your probe away from the core, clear 6 campaign levels from Dawn to Singularity, and climb 4 global leaderboards in Endless Easy, Normal, and Hard. No ads and no sign-up.</p>
+        </div>
+        <div data-lang-block="it">
+          <p class="pitch pink" id="pitchIt">Orbit Blitz è un arcade orbitale one-button gratuito. Tocca per spingere la sonda lontano dal nucleo, completa 6 livelli campagna da Dawn a Singularity e scala 4 classifiche mondiali in Endless Easy, Normal e Hard. Zero pubblicità e nessuna registrazione.</p>
+        </div>
+
+        <div class="cta-row">
+          <a class="btn pink" href="https://orbit-blitz.vercel.app" target="_blank" rel="noopener">
+            <span data-lang-block="en">Play on Web</span>
+            <span data-lang-block="it">Gioca sul Web</span>
+          </a>
+          <a class="btn primary" href="/orbitblitz/press/orbit-blitz-presskit.zip" download>
+            <span data-lang-block="en">Download Press Kit ZIP (18.02 MB)</span>
+            <span data-lang-block="it">Scarica Press Kit ZIP (18.02 MB)</span>
+          </a>
+          <a class="btn" href="/orbitblitz/press/FACT_SHEET_EN_IT.txt" download>FACT_SHEET_EN_IT.txt</a>
+          <button class="btn cyan" type="button" id="copyPitchBtn">
+            <span data-lang-block="en">Copy Summary</span>
+            <span data-lang-block="it">Copia Riassunto</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="grid-2">
+        <div class="card">
+          <h2>Fact Sheet</h2>
+          <table class="fact-table">
+            <tr><th>Title</th><td>Orbit Blitz (v1.0.0)</td></tr>
+            <tr><th>Developer</th><td>playeruption (Italy)</td></tr>
+            <tr><th>Release Date</th><td>29 November 2026</td></tr>
+            <tr><th>Platforms</th><td>Web browser (desktop &amp; mobile) · offline PWA</td></tr>
+            <tr><th>Play URL</th><td><a href="https://orbit-blitz.vercel.app" target="_blank" rel="noopener">orbit-blitz.vercel.app</a></td></tr>
+            <tr><th>Price</th><td>Free · no ads · no sign-up</td></tr>
+            <tr><th>Controls</th><td>One button (tap, click, or Space)</td></tr>
+            <tr><th>Content</th><td>6 campaign levels · Endless (Easy, Normal, Hard) · 16 unlocks</td></tr>
+            <tr><th>Language</th><td>English</td></tr>
+            <tr><th>On X</th><td><a href="https://x.com/playeruption" target="_blank" rel="noopener">@playeruption</a></td></tr>
+            <tr><th>Privacy Policy</th><td><a href="/orbitblitz/privacy/">/orbitblitz/privacy/</a></td></tr>
+            <tr><th>Press Contact</th><td><a href="mailto:press@playeruption.games">press@playeruption.games</a></td></tr>
+          </table>
+        </div>
+
+        <div class="card">
+          <h2>
+            <span data-lang-block="en">Creator &amp; Press Rights</span>
+            <span data-lang-block="it">Permessi Stampa e Creator</span>
+          </h2>
+          <div data-lang-block="en">
+            <p>Journalists, curators, YouTubers, and streamers may use the screenshots, video, GIF, logos, and key art in this kit, and record and publish their own gameplay footage of <strong>Orbit Blitz</strong>, including monetized content.</p>
+            <p>A link to <a href="https://playeruption.games/orbitblitz/" style="color:var(--gold)">playeruption.games/orbitblitz/</a> or <a href="https://orbit-blitz.vercel.app" target="_blank" rel="noopener" style="color:var(--gold)">orbit-blitz.vercel.app</a> is appreciated.</p>
+          </div>
+          <div data-lang-block="it">
+            <p>Giornalisti, curatori, YouTuber e streamer possono usare screenshot, video, GIF, loghi e key art di questo kit, oltre a registrare e pubblicare gameplay di <strong>Orbit Blitz</strong> anche in contenuti monetizzati.</p>
+            <p>Un link a <a href="https://playeruption.games/orbitblitz/" style="color:var(--gold)">playeruption.games/orbitblitz/</a> o <a href="https://orbit-blitz.vercel.app" target="_blank" rel="noopener" style="color:var(--gold)">orbit-blitz.vercel.app</a> è gradito.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Gameplay Video</h2>
+        <video class="video-frame" controls preload="none" poster="/orbitblitz/assets/orbit-blitz-video-poster.jpg" playsinline>
+          <source src="/orbitblitz/assets/orbit-blitz-gameplay.mp4" type="video/mp4" />
+        </video>
+        <p style="margin-top:10px;color:var(--muted);font-size:12.5px">
+          <span data-lang-block="en">26 s, 1280×720, Hard difficulty.</span>
+          <span data-lang-block="it">26 s, 1280×720, difficoltà Hard.</span>
+        </p>
+        <div class="cta-row">
+          <a class="btn cyan" href="/orbitblitz/assets/orbit-blitz-gameplay.mp4" download>
+            <span data-lang-block="en">Download MP4 (1280×720)</span>
+            <span data-lang-block="it">Scarica MP4 (1280×720)</span>
+          </a>
+          <a class="btn" href="/orbitblitz/assets/orbit-blitz-gameplay.gif" download>
+            <span data-lang-block="en">Download GIF (7 s)</span>
+            <span data-lang-block="it">Scarica GIF (7 s)</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Logos &amp; Key Art</h2>
+        <div class="art-grid">
+          <div class="art-card">
+            <img src="/orbitblitz/assets/orbit-blitz-icon-512.png" alt="Orbit Blitz icon 512x512" />
+            <div class="art-meta"><span>Icon 512×512</span><a class="mini-dl" href="/orbitblitz/assets/orbit-blitz-icon-512.png" download>PNG</a></div>
+          </div>
+          <div class="art-card">
+            <img src="/orbitblitz/assets/orbit-blitz-logo.png" alt="Orbit Blitz logo 1000x1000" />
+            <div class="art-meta"><span>Logo 1000×1000</span><a class="mini-dl" href="/orbitblitz/assets/orbit-blitz-logo.png" download>PNG</a></div>
+          </div>
+          <div class="art-card">
+            <img src="/orbitblitz/assets/orbit-blitz-social-card.jpg" alt="Orbit Blitz key art 1200x630" />
+            <div class="art-meta"><span>Key Art 1200×630</span><a class="mini-dl" href="/orbitblitz/assets/orbit-blitz-social-card.jpg" download>JPG</a></div>
+          </div>
+          <div class="art-card">
+            <img src="/orbitblitz/assets/playeruption-logo-400x400.png" alt="playeruption logo 400x400" />
+            <div class="art-meta"><span>Studio Logo 400×400</span><a class="mini-dl" href="/orbitblitz/assets/playeruption-logo-400x400.png" download>PNG</a></div>
+          </div>
+          <div class="art-card">
+            <img src="/orbitblitz/assets/playeruption-banner-1500x500.png" alt="playeruption banner 1500x500" />
+            <div class="art-meta"><span>Studio Banner 1500×500</span><a class="mini-dl" href="/orbitblitz/assets/playeruption-banner-1500x500.png" download>PNG</a></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="gallery-head">
+          <h2>Screenshots</h2>
+          <div class="lang-switch" role="group" aria-label="Screenshot orientation">
+            <button type="button" data-shot-mode="desktop" class="active">Desktop 16:9</button>
+            <button type="button" data-shot-mode="mobile">Mobile 9:16</button>
+          </div>
+        </div>
+        <div class="shot-grid landscape" id="shotsDesktop">
+      <figure class="shot-card">
+        <a href="/orbitblitz/assets/screenshots/desktop/orbit-blitz-title.png" target="_blank" rel="noopener">
+          <img src="/orbitblitz/assets/screenshots/desktop/orbit-blitz-title.png" alt="Title screen with Easy, Normal, and Hard selector" loading="lazy" width="1920" height="1080" />
+        </a>
+        <figcaption>
+          <span>01. <span data-lang-block="en">Title screen with Easy, Normal, and Hard selector</span><span data-lang-block="it">Schermata iniziale con selettore Easy, Normal e Hard</span></span>
+          <a class="mini-dl" href="/orbitblitz/assets/screenshots/desktop/orbit-blitz-title.png" download>PNG</a>
+        </figcaption>
+      </figure>
+      <figure class="shot-card">
+        <a href="/orbitblitz/assets/screenshots/desktop/orbit-blitz-endless-normal.png" target="_blank" rel="noopener">
+          <img src="/orbitblitz/assets/screenshots/desktop/orbit-blitz-endless-normal.png" alt="Endless mode on Normal with shifting gates and rotating arena" loading="lazy" width="1920" height="1080" />
+        </a>
+        <figcaption>
+          <span>02. <span data-lang-block="en">Endless mode on Normal with shifting gates and rotating arena</span><span data-lang-block="it">Modalità Endless Normal con cancelli mobili e arena rotante</span></span>
+          <a class="mini-dl" href="/orbitblitz/assets/screenshots/desktop/orbit-blitz-endless-normal.png" download>PNG</a>
+        </figcaption>
+      </figure>
+      <figure class="shot-card">
+        <a href="/orbitblitz/assets/screenshots/desktop/orbit-blitz-endless-hard.png" target="_blank" rel="noopener">
+          <img src="/orbitblitz/assets/screenshots/desktop/orbit-blitz-endless-hard.png" alt="Endless mode on Hard: higher start speed and no shield" loading="lazy" width="1920" height="1080" />
+        </a>
+        <figcaption>
+          <span>03. <span data-lang-block="en">Endless mode on Hard: higher start speed and no shield</span><span data-lang-block="it">Modalità Endless Hard: velocità iniziale più alta e nessuno scudo</span></span>
+          <a class="mini-dl" href="/orbitblitz/assets/screenshots/desktop/orbit-blitz-endless-hard.png" download>PNG</a>
+        </figcaption>
+      </figure>
+      <figure class="shot-card">
+        <a href="/orbitblitz/assets/screenshots/desktop/orbit-blitz-campaign.png" target="_blank" rel="noopener">
+          <img src="/orbitblitz/assets/screenshots/desktop/orbit-blitz-campaign.png" alt="Campaign level Prism with an unlocked probe skin" loading="lazy" width="1920" height="1080" />
+        </a>
+        <figcaption>
+          <span>04. <span data-lang-block="en">Campaign level Prism with an unlocked probe skin</span><span data-lang-block="it">Livello campagna Prism con una skin sbloccata</span></span>
+          <a class="mini-dl" href="/orbitblitz/assets/screenshots/desktop/orbit-blitz-campaign.png" download>PNG</a>
+        </figcaption>
+      </figure>
+      <figure class="shot-card">
+        <a href="/orbitblitz/assets/screenshots/desktop/orbit-blitz-endless-easy.png" target="_blank" rel="noopener">
+          <img src="/orbitblitz/assets/screenshots/desktop/orbit-blitz-endless-easy.png" alt="Endless mode on Easy during a star combo streak" loading="lazy" width="1920" height="1080" />
+        </a>
+        <figcaption>
+          <span>05. <span data-lang-block="en">Endless mode on Easy during a star combo streak</span><span data-lang-block="it">Modalità Endless Easy durante una combo di stelle</span></span>
+          <a class="mini-dl" href="/orbitblitz/assets/screenshots/desktop/orbit-blitz-endless-easy.png" download>PNG</a>
+        </figcaption>
+      </figure></div>
+        <div class="shot-grid" id="shotsMobile" hidden>
+      <figure class="shot-card">
+        <a href="/orbitblitz/assets/screenshots/mobile/orbit-blitz-mobile-title.png" target="_blank" rel="noopener">
+          <img src="/orbitblitz/assets/screenshots/mobile/orbit-blitz-mobile-title.png" alt="Title screen on a mobile display" loading="lazy" width="1170" height="2532" />
+        </a>
+        <figcaption>
+          <span>01. <span data-lang-block="en">Title screen on a mobile display</span><span data-lang-block="it">Schermata iniziale su schermo mobile</span></span>
+          <a class="mini-dl" href="/orbitblitz/assets/screenshots/mobile/orbit-blitz-mobile-title.png" download>PNG</a>
+        </figcaption>
+      </figure>
+      <figure class="shot-card">
+        <a href="/orbitblitz/assets/screenshots/mobile/orbit-blitz-mobile-play.png" target="_blank" rel="noopener">
+          <img src="/orbitblitz/assets/screenshots/mobile/orbit-blitz-mobile-play.png" alt="One-button gameplay on a phone" loading="lazy" width="1170" height="2532" />
+        </a>
+        <figcaption>
+          <span>02. <span data-lang-block="en">One-button gameplay on a phone</span><span data-lang-block="it">Partita one-button su smartphone</span></span>
+          <a class="mini-dl" href="/orbitblitz/assets/screenshots/mobile/orbit-blitz-mobile-play.png" download>PNG</a>
+        </figcaption>
+      </figure></div>
+      </section>
+    </main>
+
+    <footer>
+      <div><a href="/orbitblitz/">← Orbit Blitz</a> · <a href="/">playeruption.games</a></div>
+      <div><a href="mailto:press@playeruption.games">press@playeruption.games</a> · <a href="https://x.com/playeruption" target="_blank" rel="noopener">@playeruption</a> · <a href="/orbitblitz/privacy/">Privacy Policy</a></div>
+    </footer>
+  </div>
+  
+  <script>
+    (function () {
+      var html = document.documentElement;
+      var btns = document.querySelectorAll('[data-set-lang]');
+      function applyLang(lang) {
+        var next = lang === 'it' ? 'it' : 'en';
+        html.setAttribute('data-ui-lang', next);
+        html.setAttribute('lang', next);
+        btns.forEach(function (b) {
+          b.classList.toggle('active', b.getAttribute('data-set-lang') === next);
+        });
+      }
+      var paramLang = new URLSearchParams(window.location.search).get('lang');
+      applyLang(paramLang === 'it' ? 'it' : 'en');
+      btns.forEach(function (b) {
+        b.addEventListener('click', function () {
+          applyLang(b.getAttribute('data-set-lang'));
+        });
+      });
+    })();
+  </script>
+
+  <script>
+    (function () {
+      var modeBtns = document.querySelectorAll('[data-shot-mode]');
+      var dGrid = document.getElementById('shotsDesktop');
+      var mGrid = document.getElementById('shotsMobile');
+      modeBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var m = btn.getAttribute('data-shot-mode');
+          modeBtns.forEach(function (b) { b.classList.toggle('active', b === btn); });
+          dGrid.hidden = m !== 'desktop';
+          mGrid.hidden = m !== 'mobile';
+        });
+      });
+
+      var copyBtn = document.getElementById('copyPitchBtn');
+      if (copyBtn) {
+        copyBtn.addEventListener('click', function () {
+          var isIt = document.documentElement.getAttribute('data-ui-lang') === 'it';
+          var el = document.getElementById(isIt ? 'pitchIt' : 'pitchEn');
+          var txt = el ? el.textContent.trim() : '';
+          if (navigator.clipboard && txt) {
+            navigator.clipboard.writeText(txt).then(function () {
+              var old = copyBtn.innerHTML;
+              copyBtn.textContent = isIt ? 'Copiato' : 'Copied';
+              setTimeout(function () { copyBtn.innerHTML = old; }, 1600);
+            });
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
