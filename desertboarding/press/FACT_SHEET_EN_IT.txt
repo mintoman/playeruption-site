@@ -2,7 +2,7 @@ DESERT BOARDING - PRESS FACT SHEET (EN / IT)
 ==============================================
 
 [ENGLISH]
-Title:          Desert Boarding (v1.0.1)
+Title:          Desert Boarding (v1.1.0)
 Developer:      playeruption (Italy)
 Release:        Out Now (2026-12)
 App ID:         com.playeruption.desertboarding
@@ -13,7 +13,7 @@ Offline:        100% playable offline with local device save persistence
 Languages:      12 (EN, IT, FR, DE, ES, PT-BR, RU, PL, ZH-CN, ZH-TW, JA, KO)
 
 Two-Line Pitch:
-Fling yourself across endlessly generated dunes with one-finger drag-to-aim physics, tuck mid-air to chain flips and combos, and chase one-shots across shifting desert palettes. Collect coins to unlock 84 cosmetics and 31 achievements, with fair optional ads or a one-time Desert Pass.
+Fling yourself across endlessly generated dunes with one-finger drag-to-aim physics, tuck mid-air to chain flips and combos, and chase one-shots across shifting desert palettes. Unlock Descent mode at hole 10 to outrun a chasing sandstorm, collect coins for 84 cosmetics, and complete 31 achievements.
 
 Links:
 - Landing Page: https://playeruption.games/desertboarding/
@@ -25,6 +25,7 @@ Links:
 
 Key Features:
 - Pure Endless Procedural Dunes: Deterministic seed (SEED 20261219) generating infinitely varied slopes, launch lips, and palettes.
+- Descent Mode (unlocks at hole 10): Endless run chased by a sandstorm with three slow-motion flings refilled by flips and rings, coin runs for the shop, and a shareable picture of your full run trail.
 - Snappy 240Hz Physics: Smooth drag-to-aim launch, mid-air spin & tuck control, dust puffs, slow-mo flip landings, and haptics.
 - 84 Cosmetics & 31 Achievements: 3-tier shop (boards, jackets, hats, eyewear, trails), animated prestige items, 5 video-unlock items, and 3 achievement exclusives.
 - Player-Friendly Hybrid Monetization: Zero ads for the first 12 holes, soft skippable interstitials every 8 holes with 150s cooldown, contextual optional rewarded videos (milestone x3, smart top-up, 5-hole Tier-3 trial), and Fairness Rule (watching any rewarded video resets the interstitial timer).
@@ -35,7 +36,7 @@ Creators, journalists, and curators may capture, stream, and monetize gameplay f
 
 
 [ITALIANO]
-Titolo:         Desert Boarding (v1.0.1)
+Titolo:         Desert Boarding (v1.1.0)
 Sviluppatore:   playeruption (Italia)
 Uscita:         Disponibile ora (2026-12)
 App ID:         com.playeruption.desertboarding
@@ -45,7 +46,7 @@ Piattaforme:    Android (Google Play) · Rotazione libera Portrait & Landscape
 Offline:        100% giocabile offline con salvataggi locali sul dispositivo
 
 Pitch in 2 Righe:
-Lanciati tra dune procedurali infinite con fisica drag-to-aim a un dito, chiudi flip e combo in aria e centra one-shot attraverso palette desertiche sempre diverse. Accumula monete per sbloccare 84 cosmetici e 31 achievement, con annunci opzionali rispettosi o il Desert Pass unico.
+Lanciati tra dune procedurali infinite con fisica drag-to-aim a un dito, chiudi flip e combo in aria e centra one-shot attraverso palette desertiche sempre diverse. Alla buca 10 sblocchi la modalità Discesa per fuggire da una tempesta di sabbia, raccogliendo monete per 84 cosmetici e 31 achievement.
 
 Link Rapidi:
 - Pagina Gioco: https://playeruption.games/desertboarding/
