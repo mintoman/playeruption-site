@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en" data-ui-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0a0c12" />
+  <title>Songwall: Hold the Line (Cantascudo) · Privacy Policy | playeruption</title>
+  <meta name="description" content="Privacy Policy for Songwall: Hold the Line / Cantascudo (com.playeruption.songwall): 100% offline, zero personal data collected or shared, zero ads, zero analytics, local saves only." />
+  <link rel="canonical" href="https://playeruption.games/songwall/privacy/" />
+  <style>
+  :root {
+    --bg: #0a0c12;
+    --panel: #10141f;
+    --panel-inner: #0b0e15;
+    --border: #2a3246;
+    --cyan: #00c8ff;
+    --crimson: #ff283c;
+    --gold: #ffcb3d;
+    --sand: #f2c98f;
+    --mint: #47e88a;
+    --pink: #ff2d95;
+    --bronze: #d99b52;
+    --text: #e8ecf4;
+    --muted: #98a3ba;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(circle at 50% 0%, #151b2b 0%, var(--bg) 58%);
+    color: var(--text);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    line-height: 1.6;
+  }
+  .split-rule {
+    height: 4px;
+    display: flex;
+  }
+  .split-rule span { flex: 1; }
+  .split-rule span:first-child { background: var(--cyan); }
+  .split-rule span:last-child { background: var(--crimson); }
+  .wrap {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 24px 16px 60px;
+  }
+  header.topbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--border);
+  }
+  .brand-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: inherit;
+  }
+  .brand-row img {
+    width: 48px;
+    height: 48px;
+    border: 1px solid var(--border);
+    display: block;
+  }
+  .brand-name {
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    color: #fff;
+  }
+  .brand-sub { font-size: 12px; color: var(--muted); }
+  .crumb {
+    font-size: 12.5px;
+    color: var(--cyan);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .crumb a { color: var(--cyan); text-decoration: none; }
+  .crumb a:hover { text-decoration: underline; }
+  .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .nav-link {
+    color: var(--cyan);
+    text-decoration: none;
+    font-size: 12.5px;
+    padding: 6px 10px;
+    border: 1px solid var(--border);
+    background: var(--panel-inner);
+  }
+  .nav-link:hover { border-color: var(--cyan); }
+  .lang-switch {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    background: var(--panel-inner);
+  }
+  .lang-switch button {
+    background: transparent;
+    color: var(--muted);
+    border: 0;
+    padding: 6px 11px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .lang-switch button.active {
+    background: #1d273b;
+    color: var(--gold);
+  }
+  .card {
+    margin-top: 22px;
+    background: var(--panel);
+    border: 2px solid var(--border);
+    padding: 22px;
+  }
+  .eyebrow {
+    font-size: 11.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--cyan);
+    margin-bottom: 6px;
+  }
+  .eyebrow.sand { color: var(--sand); }
+  .eyebrow.pink { color: var(--pink); }
+  .eyebrow.bronze { color: var(--bronze); }
+  h1 {
+    margin: 0 0 8px;
+    font-size: clamp(23px, 4vw, 31px);
+    color: var(--gold);
+    line-height: 1.2;
+  }
+  h2 {
+    margin: 0 0 12px;
+    font-size: 14.5px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--cyan);
+  }
+  h3 {
+    margin: 18px 0 8px;
+    font-size: 14px;
+    color: var(--gold);
+  }
+  .hero-img {
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--border);
+    display: block;
+    margin: 14px 0;
+  }
+  .hero-head {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .hero-icon {
+    width: 84px;
+    height: 84px;
+    border: 2px solid var(--border);
+    border-radius: 14px;
+    flex: none;
+  }
+  .badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 12px 0 16px;
+  }
+  .badge {
+    font-size: 11.5px;
+    padding: 3px 9px;
+    border: 1px solid var(--border);
+    background: var(--panel-inner);
+    color: var(--text);
+  }
+  .badge.ok { border-color: var(--mint); color: var(--mint); }
+  .badge.warn { border-color: var(--sand); color: var(--sand); }
+  .badge.pink { border-color: var(--pink); color: var(--pink); }
+  .badge.bronze { border-color: var(--bronze); color: var(--bronze); }
+  .video-frame {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 1px solid var(--border);
+    background: #000;
+  }
+  p { margin: 0 0 12px; color: #d6deed; font-size: 13.5px; }
+  .pitch {
+    margin: 16px 0;
+    padding: 13px 16px;
+    background: var(--panel-inner);
+    border-left: 3px solid var(--sand);
+    font-size: 13.5px;
+    color: #f0f4fc;
+  }
+  .pitch.bronze { border-left-color: var(--bronze); }
+  .cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 16px;
+  }
+  .btn {
+    display: inline-block;
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 10px 15px;
+    border: 2px solid var(--border);
+    background: var(--panel-inner);
+    color: var(--text);
+    cursor: pointer;
+  }
+  .btn.primary { border-color: var(--gold); color: #090b10; background: var(--gold); }
+  .btn.sand { border-color: var(--sand); color: #0e0e12; background: var(--sand); }
+  .btn.pink { border-color: var(--pink); color: #fff; background: var(--pink); }
+  .btn.bronze { border-color: var(--bronze); color: #0e0e12; background: var(--bronze); }
+  .btn.cyan { border-color: var(--cyan); color: var(--cyan); }
+  .btn.disabled { opacity: 0.68; cursor: default; pointer-events: none; }
+  .btn:hover { opacity: 0.9; }
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 18px;
+  }
+  .games-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+    margin-top: 22px;
+  }
+  @media (min-width: 720px) {
+    .games-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  .games-grid .card { margin-top: 0; display: flex; flex-direction: column; }
+  .games-grid .hero-img { aspect-ratio: 1024 / 500; object-fit: cover; }
+  .games-grid .card .cta-row { margin-top: auto; padding-top: 12px; }
+  .fact-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  .fact-table th, .fact-table td {
+    padding: 8px 6px;
+    border-bottom: 1px solid #1e2434;
+    text-align: left;
+    vertical-align: top;
+  }
+  .fact-table th { width: 34%; color: var(--muted); font-weight: 600; }
+  .fact-table a { color: var(--gold); }
+  ul.clean { margin: 0; padding-left: 18px; font-size: 13px; color: #dce2ee; }
+  ul.clean li { margin-bottom: 8px; }
+  ul.clean strong { color: var(--sand); }
+  .art-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+  }
+  .art-card {
+    background: var(--panel-inner);
+    border: 1px solid var(--border);
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: space-between;
+  }
+  .art-card img {
+    width: 100%;
+    height: 118px;
+    object-fit: contain;
+    background: #05070b;
+    border: 1px solid #1f2636;
+  }
+  .art-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    font-size: 11.5px;
+    color: var(--muted);
+  }
+  .mini-dl {
+    color: var(--gold);
+    text-decoration: none;
+    border: 1px solid var(--gold);
+    padding: 2px 7px;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .mini-dl:hover { background: var(--gold); color: #050608; }
+  .gallery-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .gallery-head h2 { margin: 0; }
+  .shot-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 14px;
+  }
+  .shot-card {
+    margin: 0;
+    background: var(--panel-inner);
+    border: 1px solid var(--border);
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .shot-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 1px solid #1f2636;
+  }
+  .shot-card figcaption {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 11.5px;
+    color: #cdd5e6;
+    line-height: 1.4;
+  }
+  footer {
+    margin-top: 28px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  footer a { color: var(--gold); }
+  [data-lang-block="it"] { display: none; }
+  html[data-ui-lang="it"] [data-lang-block="en"] { display: none; }
+  html[data-ui-lang="it"] [data-lang-block="it"] { display: block; }
+  html[data-ui-lang="it"] span[data-lang-block="it"],
+  html[data-ui-lang="en"] span[data-lang-block="en"] { display: inline; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+  <div class="split-rule" aria-hidden="true"><span></span><span></span></div>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="crumb"><a href="/">playeruption</a> / <span>songwall</span> / privacy</div>
+      <div class="nav-right">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-set-lang="en" class="active">EN</button>
+          <button type="button" data-set-lang="it">IT</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="card">
+      <div class="badge ok" style="margin-bottom:10px">100% OFFLINE · ZERO DATA COLLECTION · ZERO ADS · ZERO ANALYTICS</div>
+      <h1>
+        <span data-lang-block="en">Songwall: Hold the Line · Privacy Policy</span>
+        <span data-lang-block="it">Cantascudo · Informativa Privacy</span>
+      </h1>
+      <p class="brand-sub">Package ID: <code>com.playeruption.songwall</code> · Developer: <strong>playeruption</strong> (Italy) · Effective: December 22, 2026</p>
+
+      <div data-lang-block="en">
+        <h3>1. Overview</h3>
+        <p><strong>Songwall: Hold the Line</strong> (Italian title: <strong>Cantascudo</strong>) is a standalone, offline single-player Android game developed by <strong>playeruption</strong> (Italy). The Open Beta is 100% free, requires no account or login, and operates no proprietary servers.</p>
+
+        <h3>2. Zero Personal Data Collected or Shared</h3>
+        <p>The app does not collect, transmit, store externally, sell, or share any personal data. In accordance with Google Play Data Safety disclosures, Songwall collects zero user data of any kind: no name, email, account info, contacts, photos, location, IP tracking, device identifiers, or Google Advertising ID (<code>AD_ID</code>).</p>
+
+        <h3>3. Zero Ads, Zero IAP &amp; Zero Analytics or Crash SDKs</h3>
+        <ul class="clean">
+          <li><strong>No advertising SDKs:</strong> no Google AdMob, no ad networks, and no rewarded or interstitial ads.</li>
+          <li><strong>No in-app purchases:</strong> no Google Play Billing and no payment processing.</li>
+          <li><strong>No analytics or crash reporting:</strong> no Firebase Analytics, no Crashlytics, no telemetry, and no third-party tracking SDKs.</li>
+          <li><strong>Offline gameplay:</strong> the app uses a standard Android WebView container whose default <code>INTERNET</code> permission is not used by the game; all gameplay, audio, and graphics run locally on the device.</li>
+        </ul>
+
+        <h3>4. Local Device Saves (<code>localStorage</code>)</h3>
+        <p>Campaign act progress, in-progress Siege runs, Siege best records, and your selected language (EN/IT) are stored strictly on your device in local WebView <code>localStorage</code>. Clearing app storage in Android settings or uninstalling the app deletes this data completely. Standard Android system backup (<code>allowBackup</code>), if turned on in your phone settings, is controlled solely by your Android/Google account and never accessed by playeruption.</p>
+
+        <h3>5. Voluntary Run Sharing</h3>
+        <p>At the end of a Siege run or Campaign victory, tapping <strong>Share</strong> opens the native Android share sheet (<code>@capacitor/share</code>) with a plain-text summary of your result. Nothing is sent automatically and no sharing occurs unless you actively select a destination app.</p>
+
+        <h3>6. Target Audience &amp; Children's Privacy</h3>
+        <p>Songwall is an action game featuring stylized fantasy spear-and-shield combat and is recommended for players aged 13+. Because the app collects zero personal data from anyone, no personal information from children or adults is ever collected, stored, or shared.</p>
+
+        <h3>7. Changes &amp; Contact</h3>
+        <p>If future versions ever introduce online features, ads, or analytics, this page and the Google Play Data Safety form will be updated before release. For privacy questions, write to <a href="mailto:press@playeruption.games" style="color:var(--gold)">press@playeruption.games</a> or <a href="mailto:mitomane@gmail.com" style="color:var(--gold)">mitomane@gmail.com</a>.</p>
+      </div>
+
+      <div data-lang-block="it">
+        <h3>1. Panoramica</h3>
+        <p><strong>Cantascudo</strong> (titolo internazionale: <strong>Songwall: Hold the Line</strong>) è un gioco Android single-player offline sviluppato da <strong>playeruption</strong> (Italia). La Open Beta è gratuita al 100%, non richiede account né accesso e non utilizza server proprietari.</p>
+
+        <h3>2. Nessuna Raccolta o Condivisione di Dati Personali</h3>
+        <p>L'app non raccoglie, non trasmette, non salva all'esterno, non vende e non condivide alcun dato personale. In linea con la scheda Sicurezza dei dati di Google Play, Cantascudo non raccoglie nessun dato: né nome, email, credenziali, contatti, foto, posizione, tracciamento IP, identificativi dispositivo o Google Advertising ID (<code>AD_ID</code>).</p>
+
+        <h3>3. Zero Pubblicità, Zero Acquisti In-App e Zero SDK di Analytics o Crash Reporting</h3>
+        <ul class="clean">
+          <li><strong>Nessuna pubblicità:</strong> nessun SDK Google AdMob, nessuna rete pubblicitaria e nessun annuncio.</li>
+          <li><strong>Nessun acquisto in-app:</strong> nessun modulo Google Play Billing e nessuna transazione.</li>
+          <li><strong>Zero analytics o crash reporting:</strong> nessun Firebase Analytics, nessun Crashlytics, nessuna telemetria e nessun SDK di tracciamento di terze parti.</li>
+          <li><strong>Gioco offline:</strong> il gioco gira in un normale contenitore WebView Android il cui permesso predefinito <code>INTERNET</code> non viene usato durante il gioco; logica, audio e grafica vengono eseguiti interamente in locale.</li>
+        </ul>
+
+        <h3>4. Salvataggi Esclusivamente Locali (<code>localStorage</code>)</h3>
+        <p>I progressi della Campagna, la partita Assedio in corso, i record dell'Assedio e la lingua scelta (IT/EN) restano salvati solo sul dispositivo nel <code>localStorage</code> locale della WebView. Cancellando i dati dell'app dalle impostazioni Android o disinstallando l'app questi salvataggi vengono rimossi definitivamente. Il backup standard del sistema operativo Android (<code>allowBackup</code>), se attivo sul telefono, dipende unicamente dall'account Android/Google dell'utente e playeruption non vi accede mai.</p>
+
+        <h3>5. Condivisione Volontaria a Fine Partita</h3>
+        <p>Al termine di un Assedio o alla vittoria nella Campagna, premere <strong>Condividi</strong> apre il foglio nativo Android (<code>@capacitor/share</code>) con un riepilogo testuale del risultato. Nulla viene inviato in automatico senza un'azione esplicita dell'utente.</p>
+
+        <h3>6. Fascia d'Età e Tutela dei Minori</h3>
+        <p>Cantascudo è un gioco d'azione con combattimento fantasy stilizzato con scudo e lancia, consigliato a un pubblico 13+. Non raccogliendo dati da alcun utente, non viene trattata alcuna informazione personale né di minori né di adulti.</p>
+
+        <h3>7. Aggiornamenti e Contatti</h3>
+        <p>Qualora versioni future introducessero funzioni online, pubblicità o statistiche, questa informativa e la sezione Sicurezza dei dati su Google Play verranno aggiornate prima del rilascio. Per richieste sulla privacy: <a href="mailto:press@playeruption.games" style="color:var(--gold)">press@playeruption.games</a> oppure <a href="mailto:mitomane@gmail.com" style="color:var(--gold)">mitomane@gmail.com</a>.</p>
+      </div>
+    </main>
+
+    <footer>
+      <div><a href="/">playeruption.games</a></div>
+      <div>Songwall: Hold the Line · Cantascudo</div>
+    </footer>
+  </div>
+  
+  <script>
+    (function () {
+      var html = document.documentElement;
+      var btns = document.querySelectorAll('[data-set-lang]');
+      function applyLang(lang) {
+        var next = lang === 'it' ? 'it' : 'en';
+        html.setAttribute('data-ui-lang', next);
+        html.setAttribute('lang', next);
+        btns.forEach(function (b) {
+          b.classList.toggle('active', b.getAttribute('data-set-lang') === next);
+        });
+        window.dispatchEvent(new CustomEvent('playeruption:lang', { detail: next }));
+      }
+      var paramLang = new URLSearchParams(window.location.search).get('lang');
+      applyLang(paramLang === 'it' ? 'it' : 'en');
+      btns.forEach(function (b) {
+        b.addEventListener('click', function () {
+          applyLang(b.getAttribute('data-set-lang'));
+        });
+      });
+    })();
+  </script>
+
+</body>
+</html>
