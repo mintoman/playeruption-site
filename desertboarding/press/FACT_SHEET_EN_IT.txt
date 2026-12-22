@@ -2,7 +2,7 @@ DESERT BOARDING - PRESS FACT SHEET (EN / IT)
 ==============================================
 
 [ENGLISH]
-Title:          Desert Boarding (v1.0.0)
+Title:          Desert Boarding (v1.0.1)
 Developer:      playeruption (Italy)
 Release:        Out Now (2026-12)
 App ID:         com.playeruption.desertboarding
@@ -35,7 +35,7 @@ Creators, journalists, and curators may capture, stream, and monetize gameplay f
 
 
 [ITALIANO]
-Titolo:         Desert Boarding (v1.0.0)
+Titolo:         Desert Boarding (v1.0.1)
 Sviluppatore:   playeruption (Italia)
 Uscita:         Disponibile ora (2026-12)
 App ID:         com.playeruption.desertboarding
