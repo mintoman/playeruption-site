@@ -1,0 +1,91 @@
+SONGWALL: HOLD THE LINE / CANTASCUDO - PRESS FACT SHEET (EN / IT)
+================================================================
+
+[ENGLISH]
+Title:          Songwall: Hold the Line (IT: Cantascudo) · v0.1.0
+Developer:      playeruption (Italy)
+Release:        Open Beta Coming Soon (2026-12)
+App ID:         com.playeruption.songwall
+Genre:          First-Person Shield-Wall Action
+Price:          100% free Open Beta (zero ads, zero in-app purchases, zero telemetry)
+Platforms:      Android (Google Play) · Locked landscape (sensorLandscape)
+Offline:        100% offline with local device saves (localStorage)
+Languages:      12 built-in languages (EN, IT, FR, DE, ES, PT-BR, RU, PL, ZH-CN, ZH-TW, JA, KO) (auto-detection plus in-game picker)
+
+Two-Line Pitch:
+Stand in the front rank of a shield wall with Ilda on your left and Corvo on your right. Lock your oak shield overhead against falling arrows, parry incoming blows on the cyan flash, thrust on the drum beat, and break the siege.
+
+Links:
+- Web Demo:       https://playeruption.games/songwall/demo/
+- itch.io Demo:   https://playeruption.itch.io/songwall
+- Landing Page:   https://playeruption.games/songwall/
+- Press Kit:      https://playeruption.games/songwall/press/
+- Privacy Policy: https://playeruption.games/songwall/privacy/
+- Google Play:    Open Beta coming soon on Google Play (com.playeruption.songwall)
+- Trailer EN:     https://playeruption.games/songwall/assets/gameplay-trailer-en.mp4
+- Trailer IT:     https://playeruption.games/songwall/assets/gameplay-trailer-it.mp4
+- Studio Hub:     https://playeruption.games/
+- On X:           https://x.com/playeruption (@playeruption)
+- Contact:        press@playeruption.games
+
+Modes & Key Features:
+- 4-Act Campaign (Dawn, Ash, Dusk, Eclipse): arrow volleys, ember hounds, iron-shielded brutes, a feint charge, and the Furnace Titan boss under a total eclipse.
+- Until Sundown (15 Minutes, unlocks after clearing the Campaign): hold from dawn to sundown against three armies (Arsi, the Hushed, and the Reavers). Each of the 6 Runes (Thunder shield, Second rank, Ember spear, Orrel archers, Shield echo, Vesna's horn) can evolve in two ways depending on the paired Oath, 12 evolutions in all. Face the Butcher, the Twins, and the Furnace Titan, then push past sundown into overtime.
+- Armory, Carvings, Pacts & Daily Challenge: 3 shields, 3 spears, 12 Carvings earned through combat deeds, optional Pacts (Half time, Alone, Hushed first, Reavers first), and a seeded Daily Challenge.
+- Directional parry ring, perfect blocks, unison spear thrusts, shield bashes, and flanking cover orders for comrades.
+- Song meter charged by obeying orders and landing parries to trigger a front-line shockwave.
+- Procedural Web Audio soundtrack: war horns, shouted commands, low drums, steel clashes, and rising choir.
+- Native haptic feedback tuned to arrows, parries, and heavy impacts.
+- Zero accounts, zero ads, zero in-app purchases, and zero analytics or crash SDKs.
+
+Trailers (1080p60 MP4, 20.35 s, direct HTTPS download):
+- English: https://playeruption.games/songwall/assets/gameplay-trailer-en.mp4
+- Italian: https://playeruption.games/songwall/assets/gameplay-trailer-it.mp4
+
+Creator & Press Permission:
+Journalists, curators, YouTubers, and streamers may capture, broadcast, review, and monetize gameplay footage, screenshots, and artwork from Songwall: Hold the Line / Cantascudo.
+
+
+[ITALIANO]
+Titolo:         Cantascudo (EN: Songwall: Hold the Line) · v0.1.0
+Sviluppatore:   playeruption (Italia)
+Uscita:         Open Beta in arrivo (2026-12)
+App ID:         com.playeruption.songwall
+Genere:         Azione in prima persona, muro di scudi
+Prezzo:         Open Beta 100% gratuita (zero pubblicità, zero acquisti in-app, zero telemetria)
+Piattaforme:    Android (Google Play) · Orientamento orizzontale bloccato (sensorLandscape)
+Offline:        100% offline con salvataggi locali sul dispositivo (localStorage)
+Lingue:         12 lingue integrate (EN, IT, FR, DE, ES, PT-BR, RU, PL, ZH-CN, ZH-TW, JA, KO) (rilevamento automatico e selettore in gioco)
+
+Pitch in 2 Righe:
+Sei in prima fila in un muro di scudi, con Ilda alla tua sinistra e Corvo alla tua destra. Alza lo scudo di quercia contro la pioggia di frecce, para sul lampo azzurro, affonda la lancia a tempo con il tamburo e spezza l'assedio.
+
+Link Rapidi:
+- Demo Web:       https://playeruption.games/songwall/demo/
+- Demo itch.io:   https://playeruption.itch.io/songwall
+- Pagina Gioco:   https://playeruption.games/songwall/
+- Press Kit:      https://playeruption.games/songwall/press/
+- Privacy Policy: https://playeruption.games/songwall/privacy/
+- Google Play:    Open Beta coming soon on Google Play (com.playeruption.songwall)
+- Trailer IT:     https://playeruption.games/songwall/assets/gameplay-trailer-it.mp4
+- Trailer EN:     https://playeruption.games/songwall/assets/gameplay-trailer-en.mp4
+- Studio Hub:     https://playeruption.games/
+- Su X:           https://x.com/playeruption (@playeruption)
+- Contatto:       press@playeruption.games
+
+Modalità e Caratteristiche:
+- Campagna in 4 atti (Alba, Cenere, Vespro, Eclissi): salve di frecce, segugi di brace, bruti con scudo di ferro, una carica finta e il Titano della Fornace sotto l'eclissi totale.
+- Fino al tramonto (15 minuti, si sblocca completando la Campagna): resisti dall'alba al tramonto contro tre eserciti (Arsi, Muti e Predoni). Ogni Runa tra le 6 (Scudo tonante, Seconda fila, Lancia di brace, Arcieri di Orrel, Eco dello scudo, Corno di Vesna) può evolvere in due modi in base al Giuramento abbinato, 12 evoluzioni in tutto. Affronta il Macellaio, i Gemelli e il Titano, poi continua oltre il tramonto.
+- Armeria, Incisioni, Patti e Sfida del Giorno: 3 scudi, 3 lance, 12 Incisioni ottenibili con le imprese sul campo, Patti facoltativi (Metà tempo, Da solo, Muti subito, Predoni subito) e una Sfida del Giorno con seme condiviso.
+- Arco di parata direzionale, parate perfette, affondi all'unisono, spallate di scudo e ordini di copertura per i compagni.
+- Barra del Canto caricata da ordini eseguiti e parate perfette per rilasciare un'onda d'urto frontale.
+- Audio procedurale Web Audio: corni da guerra, comandi gridati, tamburi, urti di ferro e coro dinamico.
+- Feedback aptico nativo calibrato su frecce, parate e impatti.
+- Nessun account, nessuna pubblicità, nessun acquisto in-app e zero SDK di analytics o crash reporting.
+
+Trailer (1080p60 MP4, 20,35 s, download diretto HTTPS):
+- Italiano: https://playeruption.games/songwall/assets/gameplay-trailer-it.mp4
+- Inglese:  https://playeruption.games/songwall/assets/gameplay-trailer-en.mp4
+
+Permessi Stampa e Creator:
+Giornalisti, curatori, YouTuber e streamer sono autorizzati a registrare, trasmettere, recensire e monetizzare video, screenshot e artwork di Cantascudo / Songwall: Hold the Line.

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Songwall: Hold the Line</title>
+<meta name="description" content="Songwall: Hold the Line (Cantascudo) — First-person fantasy shield-wall battle game. Hear the captain's horn and shouted orders, raise the shield under arrow volleys, brace against charges, thrust the spear in unison, march and charge.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#0e0e12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Songwall">
+<link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+<link rel="icon" type="image/svg+xml" href="./icon.svg">
+<link rel="manifest" href="./manifest.webmanifest">
+  <script type="module" crossorigin src="./assets/index-wLko005a.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Dc7VOAl_.css">
+</head>
+<body>
+<div id="stage">
+<canvas id="c"></canvas>
+<div id="hud">
+  <canvas id="ret"></canvas>
+  <div id="top"><div class="mate" id="mL"><span>Ilda</span><div class="bar"><i></i></div></div><div id="line"><div class="lb"><span id="lblLine">Linea</span><div class="bar"><i id="lnB"></i></div><b id="lnN"></b></div><div class="lb" id="cantoRow"><span id="lblCanto">Canto</span><div class="bar c"><i id="ctB"></i></div></div><div id="prog"></div><p id="progT"></p></div><div class="mate" id="mR"><span>Corvo</span><div class="bar"><i></i></div></div></div>
+  <div id="boss">Il Titano della Fornace<div class="bar"><i id="bossB"></i></div></div>
+  <div id="order" aria-live="assertive"></div><div id="act"></div><div id="big"></div><div id="tip"></div><div id="sub" aria-live="polite"></div>
+  <div id="kit"></div>
+  <div id="hp"><span id="hpN"></span><div class="r"><span id="lblLife">Vita</span><b id="hpT">100</b></div><div class="bar"><i id="hpG"></i><i id="hpB"></i></div><div class="st"><span id="stT">Fiato</span><div class="bar"><i id="stB"></i><u></u></div></div></div>
+  <button class="ico mute" aria-label="Togli audio" title="Togli audio"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3z"/><path class="w" d="M16 8c2 2 2 6 0 8M19 5c4 4 4 10 0 14"/><path class="x" d="M16 9l6 6M22 9l-6 6"/></svg></button>
+  <button class="ico" id="pz" aria-label="Pausa" title="Pausa"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg></button>
+  <button class="side" id="bTl" tabindex="-1"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></button>
+  <button class="pad" id="bSh" aria-label="Scudo"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6l4 6-4 6-4-6z"/></svg><span id="lblSh">SCUDO</span></button>
+  <button class="pad" id="bSp" aria-label="Lancia o passo"><svg class="s1" viewBox="0 0 24 24"><path d="M3 21L15 9M14 5l7-2-2 7-5 1z"/></svg><span class="s1" id="lblSp">LANCIA</span><svg class="s2" viewBox="0 0 24 24"><path d="M4 13l8-8 8 8M4 20l8-8 8 8"/></svg><span class="s2" id="lblStep">PASSO</span></button>
+  <button class="side" id="bTr" tabindex="-1"><svg viewBox="0 0 24 24"><path d="M9 4l8 8-8 8"/></svg></button>
+  <button id="bCt" aria-label="Canto"><svg viewBox="0 0 24 24"><path d="M12 3v18M7 7v10M17 7v10M3 10v4M21 10v4"/></svg><span id="lblCt">CANTO</span></button>
+</div>
+<section class="pane" id="menu"><div id="ttl"></div><h1 id="menuTitle">Cantascudo</h1><p class="tag" id="menuTag">Sei uno scudo nella linea. Ascolta gli ordini, tieni la posizione, torna a casa.</p><div class="row"><button class="btn" id="resRun" hidden></button><button class="btn" id="go">Campagna</button><span class="acts" id="acts" hidden></span><button class="btn" id="vig">Fino al tramonto, 15 minuti</button><button class="btn g" id="cont" hidden></button><button class="btn g lang" id="langMenu" aria-label="Lingua">IT / EN</button><button class="btn g lang" id="armBtn" hidden></button><button class="btn g lang" id="marksBtn"></button><span id="best"></span></div><p id="keys"></p></section>
+<section class="pane" id="brief"><p id="brN"></p><div id="brT"></div><p id="brG"></p><ol id="brP"></ol><div id="brH"></div><button class="btn" id="brB">In posizione</button></section>
+<section class="pane" id="boon"><h2 id="boonH">Un dono per chi ha tenuto la linea</h2><p id="rec"></p><div id="cards"></div><button class="btn g cg-btn cg-reroll" id="cgReroll" hidden></button></section>
+<section class="pane" id="pause"><h2 id="pauseH">La linea aspetta</h2><div class="row"><button class="btn" id="res">Riprendi</button><button class="btn g" id="helpBtn">Istruzioni</button><button class="btn g" id="quit">Torna al titolo</button><button class="btn g lang" id="langPause" aria-label="Lingua">IT / EN</button></div></section>
+<section class="pane" id="end"><div id="endT"></div><p id="endP"></p><div id="endM" class="end-ms" hidden></div><div id="endS"></div><p id="endB"></p><div class="row"><button class="btn cg-btn cg-revive" id="cgRevive" hidden></button><a class="btn demo-cta" id="demoFullCta" href="https://playeruption.itch.io/songwall" target="_blank" rel="noopener" hidden></a><button class="btn" id="again"></button><button class="btn g" id="tryVig" hidden></button><button class="btn g" id="shareRun" hidden>Condividi</button><button class="btn g" id="home">Torna al titolo</button></div></section>
+<button class="ico fs-btn" id="fsBtn" type="button" hidden aria-label="Fullscreen" title="Fullscreen"><svg viewBox="0 0 24 24"><path class="fs-in" d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/><path class="fs-out" d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg></button>
+</div>
+<div id="bootSplash" class="boot-splash" hidden></div>
+<div id="load">La linea si schiera…</div>
+</body>
+</html>

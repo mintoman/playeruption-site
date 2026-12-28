@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#0a0c12" />
   <title>playeruption · Indie Games</title>
-  <meta name="description" content="playeruption is an independent game micro-studio crafting compact arcade and roguelike games. Explore Desert Boarding, Wheels of Urizen, and Orbit Blitz." />
+  <meta name="description" content="playeruption is an independent game studio in Italy building compact action, arcade, and roguelike games: Songwall: Hold the Line, Desert Boarding, Wheels of Urizen, and Orbit Blitz." />
   <link rel="canonical" href="https://playeruption.games/" />
   <link rel="icon" type="image/png" href="/assets/playeruption-logo-400x400.png" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="playeruption · Indie Games" />
-  <meta property="og:description" content="Compact indie games from Italy: Desert Boarding, Wheels of Urizen, and Orbit Blitz." />
+  <meta property="og:description" content="Compact indie games from Italy: Songwall: Hold the Line, Desert Boarding, Wheels of Urizen, and Orbit Blitz." />
   <meta property="og:url" content="https://playeruption.games/" />
   <meta property="og:image" content="https://playeruption.games/assets/playeruption-banner-1500x500.png" />
   <style>
@@ -25,6 +25,7 @@
     --sand: #f2c98f;
     --mint: #47e88a;
     --pink: #ff2d95;
+    --bronze: #d99b52;
     --text: #e8ecf4;
     --muted: #98a3ba;
   }
@@ -135,6 +136,7 @@
   }
   .eyebrow.sand { color: var(--sand); }
   .eyebrow.pink { color: var(--pink); }
+  .eyebrow.bronze { color: var(--bronze); }
   h1 {
     margin: 0 0 8px;
     font-size: clamp(23px, 4vw, 31px);
@@ -189,6 +191,7 @@
   .badge.ok { border-color: var(--mint); color: var(--mint); }
   .badge.warn { border-color: var(--sand); color: var(--sand); }
   .badge.pink { border-color: var(--pink); color: var(--pink); }
+  .badge.bronze { border-color: var(--bronze); color: var(--bronze); }
   .video-frame {
     width: 100%;
     height: auto;
@@ -205,7 +208,7 @@
     font-size: 13.5px;
     color: #f0f4fc;
   }
-  .pitch.pink { border-left-color: var(--pink); }
+  .pitch.bronze { border-left-color: var(--bronze); }
   .cta-row {
     display: flex;
     flex-wrap: wrap;
@@ -227,8 +230,9 @@
   .btn.primary { border-color: var(--gold); color: #090b10; background: var(--gold); }
   .btn.sand { border-color: var(--sand); color: #0e0e12; background: var(--sand); }
   .btn.pink { border-color: var(--pink); color: #fff; background: var(--pink); }
+  .btn.bronze { border-color: var(--bronze); color: #0e0e12; background: var(--bronze); }
   .btn.cyan { border-color: var(--cyan); color: var(--cyan); }
-  .btn.disabled { opacity: 0.58; cursor: default; pointer-events: none; }
+  .btn.disabled { opacity: 0.68; cursor: default; pointer-events: none; }
   .btn:hover { opacity: 0.9; }
   .grid-2 {
     display: grid;
@@ -237,9 +241,14 @@
   }
   .games-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    grid-template-columns: 1fr;
     gap: 18px;
     margin-top: 22px;
+  }
+  @media (min-width: 720px) {
+    .games-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
   }
   .games-grid .card { margin-top: 0; display: flex; flex-direction: column; }
   .games-grid .hero-img { aspect-ratio: 1024 / 500; object-fit: cover; }
@@ -306,11 +315,8 @@
   .gallery-head h2 { margin: 0; }
   .shot-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-    gap: 14px;
-  }
-  .shot-grid.landscape {
     grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 14px;
   }
   .shot-card {
     margin: 0;
@@ -365,12 +371,13 @@
         <div>
           <div class="brand-name">playeruption</div>
           <div class="brand-sub">
-            <span data-lang-block="en">indie games · now forging</span>
-            <span data-lang-block="it">giochi indie · sviluppo indipendente</span>
+            <span data-lang-block="en">indie games · independent studio</span>
+            <span data-lang-block="it">giochi indie · studio indipendente</span>
           </div>
         </div>
       </a>
       <div class="nav-right">
+        <a class="nav-link" href="/songwall/">Songwall</a>
         <a class="nav-link" href="/desertboarding/">Desert Boarding</a>
         <a class="nav-link" href="/press/">Wheels of Urizen</a>
         <a class="nav-link" href="/orbitblitz/">Orbit Blitz</a>
@@ -382,6 +389,43 @@
     </header>
 
     <main class="games-grid">
+      <section class="card">
+        <div class="eyebrow bronze">
+          <span data-lang-block="en">Web Demo Live · v0.1.0</span>
+          <span data-lang-block="it">Demo Web Disponibile · Cantascudo · v0.1.0</span>
+        </div>
+        <h1>
+          <span data-lang-block="en">Songwall: Hold the Line</span>
+          <span data-lang-block="it">Cantascudo · Songwall</span>
+        </h1>
+        <img class="hero-img" src="/songwall/assets/feature-graphic-1024x500.png" alt="Songwall: Hold the Line key art" width="1024" height="500" />
+        <div class="badges">
+          <span class="badge bronze">Free Web Demo</span>
+          <span class="badge ok">Zero Ads · Zero IAP</span>
+          <span class="badge ok">Zero Telemetry</span>
+          <span class="badge">100% Offline</span>
+          <span class="badge">12 Languages</span>
+          <span class="badge">Landscape 3D</span>
+        </div>
+        <div data-lang-block="en">
+          <p>First-person shield-wall combat playable right in your browser (desktop &amp; mobile) and coming to Android &amp; PC. Lock your oak shield overhead against falling arrows, parry brutes on the cyan flash, thrust on the drum beat, and break the siege.</p>
+        </div>
+        <div data-lang-block="it">
+          <p>Combattimento in muro di scudi in prima persona giocabile subito nel browser (PC e mobile) e in arrivo su Android e PC. Alza lo scudo contro le frecce, para sul lampo azzurro, affonda a tempo con il tamburo e reggi l'assedio.</p>
+        </div>
+        <div class="cta-row">
+          <a class="btn primary" href="/songwall/demo/"><span data-lang-block="en">Play Web Demo</span><span data-lang-block="it">Gioca Demo Web</span></a>
+          <a class="btn bronze" href="https://playeruption.itch.io/songwall" target="_blank" rel="noopener">itch.io</a>
+          
+          <a class="btn" href="/songwall/">
+            <span data-lang-block="en">Game Page</span>
+            <span data-lang-block="it">Scheda Gioco</span>
+          </a>
+          <a class="btn cyan" href="/songwall/press/">Press Kit</a>
+          <a class="btn" href="/songwall/privacy/">Privacy</a>
+        </div>
+      </section>
+
       <section class="card">
         <div class="eyebrow sand">
           <span data-lang-block="en">Out Now · v1.1.0</span>
@@ -477,7 +521,7 @@
 
     <footer>
       <div>playeruption · <a href="mailto:press@playeruption.games">press@playeruption.games</a> · <a href="https://x.com/playeruption" target="_blank" rel="noopener">@playeruption</a></div>
-      <div><a href="/desertboarding/privacy/">Desert Boarding Privacy</a> · <a href="/privacy/">Wheels of Urizen Privacy</a> · <a href="/orbitblitz/privacy/">Orbit Blitz Privacy</a></div>
+      <div><a href="/songwall/privacy/">Songwall Privacy</a> · <a href="/desertboarding/privacy/">Desert Boarding Privacy</a> · <a href="/privacy/">Wheels of Urizen Privacy</a> · <a href="/orbitblitz/privacy/">Orbit Blitz Privacy</a></div>
     </footer>
   </div>
   
@@ -492,6 +536,7 @@
         btns.forEach(function (b) {
           b.classList.toggle('active', b.getAttribute('data-set-lang') === next);
         });
+        window.dispatchEvent(new CustomEvent('playeruption:lang', { detail: next }));
       }
       var paramLang = new URLSearchParams(window.location.search).get('lang');
       applyLang(paramLang === 'it' ? 'it' : 'en');
